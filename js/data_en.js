@@ -717,7 +717,7 @@ window.SEIDO_L10N.en = {
    "Amounts already paid as the High-Cost Medical Expense Benefit or as high-cost long-term care (preventive care) service costs are subtracted in the calculation.",
    "Under National Health Insurance and the Late-Stage Elderly Medical Care System, applications go to the municipality or the regional alliance."
   ],
-  "recent": ""
+  "recent": "Under a ministerial ordinance amendment of November 12, Reiwa 8 (2026) (Ministry of Health, Labour and Welfare Ordinance No. 153, in force from the date of promulgation), municipalities running National Health Insurance and the Medical Care Associations for the Latter-Stage Elderly may set their own rules that omit the application procedure for the combined high-cost long-term care benefit (高額介護合算療養費) (Article 27-28 of the Ordinance for Enforcement of the National Health Insurance Act, and others). Whether and to what extent the application is omitted differs by municipality or association, so it is best checked in the insurer's own guidance."
  },
  "tokutei-shippei-juryosho": {
   "name": "Certificate for Specified Diseases (special provision of the High-Cost Medical Expense Benefit for long-term high-cost illnesses)",
@@ -973,7 +973,7 @@ window.SEIDO_L10N.en = {
    "Health insurance and workers' accident insurance cannot be used together. When a work-caused injury or illness has been treated using health insurance, a procedure to switch is required",
    "Telephone consultation is available on the Workers' Accident Insurance Consultation Line (0570-006031, weekdays 8:30-17:15)"
   ],
-  "recent": "From November 1, 2024 (Reiwa 6, 2024/11/1), freelancers engaged in specified entrusted business were added to the scope of special enrollment in workers' accident compensation insurance",
+  "recent": "From November 1, 2024 (Reiwa 6, 2024/11/1), freelancers engaged in specified entrusted business were added to the scope of special enrollment in workers' accident compensation insurance. From April 1, Reiwa 9 (2027), the age and disability requirements that applied only to husbands among the survivors who can receive survivors' (compensation) pensions will be removed (the same treatment as wives), and the pension amount when there is 1 survivor will be a uniform 175 days' worth of the basic daily benefit amount. In addition, for diseases specified by Cabinet Order as ones whose connection to work cannot easily be determined, the limitation period for claiming medical (compensation) benefits, absence from work (compensation) benefits and some others will be extended from 2 years to 5 years (Act Partially Amending the Workers' Accident Compensation Insurance Act, etc., Act No. 60 of Reiwa 8 (2026), promulgated July 17, 2026).",
   "phoneNote": "Workers' accident insurance helpline: weekdays 8:30-17:15"
  },
  "kyushokusha-shien": {
@@ -2822,7 +2822,7 @@ window.SEIDO_L10N.en = {
    "Reductions may in principle apply only to premiums from the month of application onward (Osaka City example)",
    "The involuntary-unemployment reduction is assessed by checking the reason for leaving employment on employment insurance documents"
   ],
-  "recent": "From Reiwa 8 (FY2026), a child and child-rearing support portion was newly added (assessment cap 30,000 yen), bringing the total annual assessment cap to 1,130,000 yen. For the child and child-rearing support portion, the per-capita levy is reduced by its full amount for insured persons up to the first March 31 after turning 18 (Reiwa 8 (FY2026) guides of Sendai City, Akashi City, and Osaka City). Treatment of the per-capita reduction for children in the medical portion and others differs by municipality, so it is best checked in the insurer's own guidance. Exemption of premiums for the prenatal and postnatal period has been in place since January of Reiwa 6 (2024)."
+  "recent": "From Reiwa 8 (FY2026), a child and child-rearing support portion was newly added (assessment cap 30,000 yen), bringing the total annual assessment cap to 1,130,000 yen. For the child and child-rearing support portion, the per-capita levy is reduced by its full amount for insured persons up to the first March 31 after turning 18 (Reiwa 8 (FY2026) guides of Sendai City, Akashi City, and Osaka City). As a national measure, 50% of the per-capita levy (均等割) for preschool children has been reduced since April of Reiwa 4 (2022), and from April of Reiwa 9 (2027) this 50% reduction will be extended to children up to high-school age (Act Partially Amending the Health Insurance Act, etc., Act No. 31 of Reiwa 8 (2026)). Whether a municipality adds a larger reduction for children of its own differs by municipality, so it is best checked in the insurer's own guidance. Exemption of premiums for the prenatal and postnatal period has been in place since January of Reiwa 6 (2024)."
  },
  "kouki-iryo-hokenryo-keigen": {
   "name": "Reduction of Latter-Stage Elderly Medical Insurance Premiums",
