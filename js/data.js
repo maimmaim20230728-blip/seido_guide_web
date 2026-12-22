@@ -1,6 +1,6 @@
 /* 自動生成ファイル: node _build_data.js が work/research/*.json から生成する。直接編集しない */
 window.SEIDO_DATA = {
- "updated": "2026-12-08",
+ "updated": "2026-12-23",
  "categories": [
   {
    "id": "seikatsu",
@@ -98,44 +98,44 @@ window.SEIDO_DATA = {
     "年金や各種手当など、他の制度で受けられる給付の活用が優先される",
     "親族への事前相談は申請の条件ではない",
     "決定に不服がある場合は審査請求の仕組みがある(詳細は福祉事務所で案内される)",
-    "平成25年の生活扶助基準改定に関する最高裁判決を踏まえた保護費の追加給付が行われている。現在保護を受けている世帯は原則として申出が不要とされ、現在受けていない世帯は当時保護を受けていた自治体への申出が必要とされている。厚生労働省が追加給付の相談センター(0120-179-445・平日9時から17時)を設けている"
+    "平成25年の生活扶助基準改定に関する最高裁判決を踏まえた保護費の追加給付が行われている。現在保護を受けている世帯は原則として申出が不要とされ、現在受けていない世帯は当時保護を受けていた自治体への申出が必要とされている。厚生労働省が追加給付の相談センター(0120-179-445・平日9時から17時。2026年12月29日から2027年1月3日までは休み)を設けている。平成25年8月以降に、いまとは別の自治体で保護を受けていた期間の分は、その自治体への申出が必要とされている"
    ],
    "recent": "令和7年(2025年)10月から生活扶助基準が改定され、令和7・8年度(令和9年3月31日まで)の臨時的・特例的措置として1人あたり月額1,500円の特例加算が行われている(入院患者・介護施設入所者は月額1,000円を維持)。経過的加算の調整により、改定後の生活扶助費は改定前と比べて同額または増額となるとされている。令和8年10月1日からは1年間、特例加算が1,000円引き上げられ、1人あたり月額2,500円になった(令和8年6月11日厚生労働省告示第245号。入院患者・介護施設入所者は月額1,000円を維持)。また、令和7年6月27日の最高裁判決を踏まえ、令和8年2月20日に告示が公布され令和8年3月1日から適用された保護費の追加給付が行われており、現在保護を受けていない世帯からの申出の受付期間は令和8年8月1日から令和9年7月31日までとされている。",
    "sources": [
     {
      "title": "生活保護制度(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatuhogo/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "生活保護を申請したい方へ(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsuhogopage.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "生活保護法(昭和25年法律第144号)第24条(厚生労働省法令等データベース)",
      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82048000&dataType=0&pageNo=1",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "平成25年から実施した生活扶助基準改定に関する最高裁判決を踏まえた保護費等の追加給付について(川崎市)",
      "url": "https://www.city.kawasaki.jp/350/page/0000185033.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "令和8年度生活扶助基準の見直しについて(第55回社会保障審議会生活保護基準部会 資料4・厚生労働省)",
      "url": "https://www.mhlw.go.jp/content/12002000/001662704.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "平成25年生活扶助基準改定に関する最高裁判決への対応について(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/newpage_68902.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "最高裁判決を踏まえた保護費の追加給付相談センター(厚生労働省)",
      "url": "https://tsuikakyufu-sodancenter.mhlw.go.jp/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -171,12 +171,12 @@ window.SEIDO_DATA = {
     {
      "title": "制度の紹介(生活困窮者自立支援制度)(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059425.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "生活困窮者自立支援法等の一部改正法(令和6年)(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/shingi/other-syakai_141308_00004.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -211,12 +211,12 @@ window.SEIDO_DATA = {
     {
      "title": "制度の紹介(生活困窮者自立支援制度)(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059425.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "生活困窮者自立支援法等の一部改正法(令和6年)(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/shingi/other-syakai_141308_00004.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -251,12 +251,12 @@ window.SEIDO_DATA = {
     {
      "title": "制度の紹介(生活困窮者自立支援制度)(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059425.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "生活困窮者自立支援法等の一部改正法(令和6年)(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/shingi/other-syakai_141308_00004.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -269,7 +269,7 @@ window.SEIDO_DATA = {
     "seikatsu"
    ],
    "target": "失業や減収などにより生活の立て直しが必要な低所得世帯(市町村民税非課税程度で、必要な資金を他から借り受けることが困難な世帯)など。原則として、生活困窮者自立支援制度の自立相談支援事業の利用が貸付の要件とされている。",
-   "benefit": "生活支援費は2人以上の世帯で月20万円以内、単身世帯で月15万円以内(貸付期間は原則3か月、延長により最長12か月)。このほか住宅入居費(敷金・礼金など)40万円以内、一時生活再建費(滞納している公共料金等の立て替え費用などを含む)60万円以内。利子は連帯保証人ありで無利子、なしで年1.5%(連帯保証人は原則必要だが、いない場合でも貸付を受けられる取扱いとされている)。据置期間は、生活支援費が最終貸付日から6か月以内、住宅入居費・一時生活再建費が貸付けの日から6か月以内。償還期限はいずれも据置期間経過後10年以内(2026-08-31時点で確認した現行条件)。",
+   "benefit": "生活支援費は2人以上の世帯で月20万円以内、単身世帯で月15万円以内(貸付期間は原則3か月、延長により最長12か月)。このほか住宅入居費(敷金・礼金など)40万円以内、一時生活再建費(滞納している公共料金等の立て替え費用などを含む)60万円以内。利子は連帯保証人ありで無利子、なしで年1.5%(連帯保証人は原則必要だが、いない場合でも貸付を受けられる取扱いとされている)。据置期間は、生活支援費が最終貸付日から6か月以内、住宅入居費・一時生活再建費が貸付けの日(生活支援費とあわせて借りる場合は、生活支援費の最終貸付日)から6か月以内。償還期限はいずれも据置期間経過後10年以内(2026-08-31時点で確認した現行条件)。",
    "window": "市区町村社会福祉協議会(実施主体は都道府県社会福祉協議会)",
    "phone": "0120-46-1999",
    "documents": [
@@ -292,22 +292,22 @@ window.SEIDO_DATA = {
     {
      "title": "生活福祉資金貸付制度(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsu-fukushi-shikin1/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "生活福祉資金一覧(貸付条件等)(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsu-fukushi-shikin1/kashitsukejoken.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "平成27年度 生活福祉資金貸付事業の見直しの概要(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsu-fukushi-shikin1/minaoshi.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "福祉の貸付制度(全国社会福祉協議会)",
      "url": "https://www.shakyo.or.jp/guide/shikin/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -346,17 +346,17 @@ window.SEIDO_DATA = {
     {
      "title": "生活福祉資金貸付制度(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsu-fukushi-shikin1/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "生活福祉資金一覧(貸付条件等)(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsu-fukushi-shikin1/kashitsukejoken.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "平成27年度 生活福祉資金貸付事業の見直しの概要(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsu-fukushi-shikin1/minaoshi.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -398,17 +398,17 @@ window.SEIDO_DATA = {
     {
      "title": "生活福祉資金貸付制度(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsu-fukushi-shikin1/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "生活福祉資金一覧(貸付条件等)(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsu-fukushi-shikin1/kashitsukejoken.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "福祉の貸付制度(全国社会福祉協議会)",
      "url": "https://www.shakyo.or.jp/guide/shikin/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -446,12 +446,12 @@ window.SEIDO_DATA = {
     {
      "title": "臨時特例つなぎ資金(北海道 保健福祉部福祉局地域福祉課)",
      "url": "https://www.pref.hokkaido.lg.jp/hf/feg/rinnjitokureitunagisikinn.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "生活福祉資金貸付制度・臨時特例つなぎ資金貸付制度について(石川県)",
      "url": "https://www.pref.ishikawa.lg.jp/kousei/seikatsufukushi/seikatsufukushi.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -493,7 +493,7 @@ window.SEIDO_DATA = {
     {
      "title": "日常生活自立支援事業(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/chiiki-fukusi-yougo/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -535,12 +535,12 @@ window.SEIDO_DATA = {
     {
      "title": "生活福祉資金貸付制度(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsu-fukushi-shikin1/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "生活福祉資金一覧(貸付条件等)(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatsu-fukushi-shikin1/kashitsukejoken.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -579,12 +579,12 @@ window.SEIDO_DATA = {
     {
      "title": "生活保護法(昭和25年法律第144号)第18条(厚生労働省法令等データベース)",
      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82048000&dataType=0&pageNo=1",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "生活保護制度(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/seikatuhogo/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -621,37 +621,37 @@ window.SEIDO_DATA = {
     "ヤミ金融についての通報・相談先として、金融庁は警察・消費生活センター・日本弁護士連合会・日本司法書士会連合会を案内している",
     "浪費やギャンブル等のための資金を新たに借り入れられないようにする「貸付自粛制度」がある。本人(または法定代理人等)が日本貸金業協会か全国銀行個人信用情報センターに申告すると、一定期間、貸付自粛情報が信用情報機関に登録される"
    ],
-   "recent": "2026年9月1日から12月31日まで「多重債務者相談強化キャンペーン2026」が実施されており、各地で相談会等が開かれる(開催予定は金融庁のページで公表されている)",
+   "recent": "2026年は、9月1日から12月31日までが「多重債務者相談強化キャンペーン2026」の期間で、各地で相談会などが開かれている(開催の予定は金融庁のページで公表されている)。キャンペーンの期間が終わったあとも、ふだんの相談窓口は利用できる",
    "sources": [
     {
      "title": "多重債務についての相談窓口(金融庁)",
      "url": "https://www.fsa.go.jp/soudan/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "多重債務者対策・貸金業法等について(金融庁)",
      "url": "https://www.fsa.go.jp/policy/kashikin/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "「多重債務者相談強化キャンペーン2026」における相談会の開催状況及び予定等について(金融庁)",
      "url": "https://www.fsa.go.jp/policy/kashikin/soudankai2026.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "貸付自粛制度について(金融庁)",
      "url": "https://www.fsa.go.jp/policy/kashikin/kasitsukejisyuku.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "借金が返せない方へ 無料で相談できる国の窓口(関東財務局)",
      "url": "https://lfb.mof.go.jp/kantou/information/5222_200407/madaguchi.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "多重債務無料相談窓口(近畿財務局)",
      "url": "https://lfb.mof.go.jp/kinki/498.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -706,32 +706,32 @@ window.SEIDO_DATA = {
     {
      "title": "厚生労働省 生活支援特設ホームページ 住居確保給付金:制度概要",
      "url": "https://corona-support.mhlw.go.jp/jukyokakuhokyufukin/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "厚生労働省 生活支援特設ホームページ 住居確保給付金:手続きの流れ",
      "url": "https://corona-support.mhlw.go.jp/jukyokakuhokyufukin/flow.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "厚生労働省 生活困窮者自立支援制度の沿革",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000073432.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "台東区 住居確保給付金の支給(家賃補助)",
      "url": "https://www.city.taito.lg.jp/kurashi/soudan/seikatsu/jyukyokakuho.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "徳島県 住居確保給付金(家賃補助・転居費用補助)等のご案内",
      "url": "https://www.pref.tokushima.lg.jp/ippannokata/kenko/chiikifukushi/7215727",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "堺市 住居確保給付金(転居費用補助)について",
      "url": "https://www.city.sakai.lg.jp/kenko/fukushikaigo/seikatsuhogo/jyuukyokakuho_tenkyohiyouhojo.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -777,17 +777,17 @@ window.SEIDO_DATA = {
     {
      "title": "国土交通省 公営住宅の優先入居について",
      "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000096.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "e-Gov法令検索 公営住宅法施行令(第6条 入居者資格の収入の金額)",
      "url": "https://laws.e-gov.go.jp/law/326CO0000000240",
-     "checked": "2026-12-08"
+     "checked": "2026-12-23"
     },
     {
      "title": "小値賀町 収入基準について教えてください。(公営住宅)",
      "url": "https://www.town.ojika.lg.jp/faq/sumai-kankyou-infura/16/708.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -825,22 +825,22 @@ window.SEIDO_DATA = {
     {
      "title": "国土交通省 住宅セーフティネット制度",
      "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000055.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "国土交通省 住宅確保要配慮者に対する賃貸住宅の供給の促進に関する法律等の一部を改正する法律について",
      "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk7_000054.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "セーフティネット住宅情報提供システム",
      "url": "https://safetynet-jutaku.mlit.go.jp/guest/index.php",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "居住サポート住宅情報提供システム",
      "url": "https://support-jutaku.mlit.go.jp/guest/index.php",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -877,22 +877,22 @@ window.SEIDO_DATA = {
     {
      "title": "厚生労働省 生活困窮者自立支援制度",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059425.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "厚生労働省 生活困窮者自立支援制度の沿革",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000073432.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "住まい・生活の困りごと相談「すまこま。」(厚生労働省主催) 一時生活支援事業",
      "url": "https://sumakoma.mhlw.go.jp/organization/poverty_2-2/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "千葉市 一時的な居所の提供について(一時生活支援事業)",
      "url": "https://www.city.chiba.jp/hokenfukushi/hogo/ichijiseikatusien.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -933,17 +933,17 @@ window.SEIDO_DATA = {
     {
      "title": "e-Gov法令検索 公営住宅法(第16条第5項=家賃の減免、第19条=家賃・敷金の徴収猶予)",
      "url": "https://laws.e-gov.go.jp/law/326AC1000000193",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "鹿児島市 市営住宅家賃等減免申請",
      "url": "https://www.city.kagoshima.lg.jp/kensetu/kenchiku/jutaku/kurashi/sumai/shie/nyukyo/shinsesho/genmen.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "北九州市 家賃の減免再申請手続きはお済みですか",
      "url": "https://www.city.kitakyushu.lg.jp/contents/07300028.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -985,22 +985,22 @@ window.SEIDO_DATA = {
     {
      "title": "住宅金融支援機構 月々の返済でお困りになったとき",
      "url": "https://www.jhf.go.jp/hensai/hensai/komatta.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "住宅金融支援機構 タイプ別返済方法変更メニュー",
      "url": "https://www.jhf.go.jp/hensai/hensai/type.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "住宅金融支援機構 返済方法の変更を希望するとき",
      "url": "https://www.jhf.go.jp/hensai/hensai/kibou.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "住宅金融支援機構 お問い合わせの内容に応じた番号",
      "url": "https://www.jhf.go.jp/faq/contact/number.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -1018,8 +1018,8 @@ window.SEIDO_DATA = {
     "kaigo"
    ],
    "target": "60歳以上の人、または要介護・要支援の認定を受けている60歳未満の人。同居できるのは配偶者、60歳以上の親族、要介護・要支援の認定を受けている親族などで、都道府県知事が特別の理由があると認めた人を含む。",
-   "benefit": "高齢者の居住の安定確保に関する法律に基づいて都道府県・政令指定都市・中核市に登録されたバリアフリーの住宅に、賃貸借契約などで入居できる。安否確認(状況把握)と生活相談のサービスが必ず付き、資格を持つ職員が少なくとも日中は住宅または近隣の建物に常駐する(夜間は緊急通報システム等で対応)。居室は原則25平方メートル以上(共用の居間や食堂が十分にある場合は18平方メートル以上)で、台所・水洗便所・収納・洗面・浴室を備える。契約面では、権利金などを受け取らないこと、入院や心身の状況の変化を理由に事業者から一方的に解約できないこと、前払家賃の返還ルールと保全措置があることが登録の基準になっている。食事の提供や介護・家事の支援を別料金で用意している住宅もある。",
-   "window": "都道府県・政令指定都市・中核市の高齢者住宅担当課(登録と指導監督)。物件探しはサービス付き高齢者向け住宅情報提供システム。入居の申込みは各住宅の運営事業者。介護の相談は地域包括支援センター",
+   "benefit": "高齢者の居住の安定確保に関する法律に基づいて都道府県・政令指定都市・中核市に登録されたバリアフリーの住宅に、賃貸借契約などで入居できる。安否確認(状況把握)と生活相談のサービスが必ず付き、資格を持つ職員が少なくとも日中は住宅または近隣の建物に常駐する(夜間は緊急通報システム等で対応。入居者の同意など一定の条件を満たして、常駐しない方式をとる住宅もある)。居室は原則25平方メートル以上(共用の居間や食堂が十分にある場合は18平方メートル以上)で、台所・水洗便所・収納・洗面・浴室を備える(台所・収納・浴室は、各部屋ではなく共同で使う場所にある場合もある)。契約面では、権利金などを受け取らないこと、入院や心身の状況の変化を理由に事業者から一方的に解約できないこと、前払家賃の返還ルールと保全措置があることが登録の基準になっている。食事の提供や介護・家事の支援を別料金で用意している住宅もある。",
+   "window": "都道府県・政令指定都市・中核市の高齢者住宅担当課(登録と指導監督)。物件探しはサービス付き高齢者向け住宅情報提供システム(2026年12月23日時点で緊急停止中)。入居の申込みは各住宅の運営事業者。介護の相談は地域包括支援センター",
    "phone": "",
    "documents": [
     "本人確認書類",
@@ -1028,7 +1028,7 @@ window.SEIDO_DATA = {
     "健康診断書や診療情報提供書(事業者により求められる場合がある)"
    ],
    "steps": [
-    "サービス付き高齢者向け住宅情報提供システムで、地域・家賃・サービス内容から住宅を探す",
+    "サービス付き高齢者向け住宅情報提供システムで、地域・家賃・サービス内容から住宅を探す(2026年12月23日時点で緊急停止中のため、止まっている間は都道府県・市の高齢者住宅担当課や地域包括支援センターに聞く)",
     "登録事項や重要事項説明書で、家賃・共益費・サービス費・前払金の有無と返還ルールを確認する",
     "見学し、状況把握と生活相談を誰がどの時間帯にどう行うかを確認する",
     "運営事業者に入居を申し込み、審査を受ける",
@@ -1042,32 +1042,32 @@ window.SEIDO_DATA = {
     "有料老人ホームに該当するサービス付き高齢者向け住宅もあり、提供されるサービスの範囲は住宅により異なる",
     "家賃の負担が重い場合は、公営住宅や住宅セーフティネット制度(居住サポート住宅)も選択肢になる"
    ],
-   "recent": "2024年公布の改正法(住宅確保要配慮者に対する賃貸住宅の供給の促進に関する法律等の一部を改正する法律)により高齢者の居住の安定確保に関する法律も改正され、2025年10月1日に施行された。終身建物賃貸借制度の見直し、サービス付き高齢者向け住宅の目的外使用等に関する省令改正、高齢者の居住の安定確保に関する基本方針の改正(2025年7月18日公布・10月1日施行)などが行われた。",
+   "recent": "2024年公布の改正法(住宅確保要配慮者に対する賃貸住宅の供給の促進に関する法律等の一部を改正する法律)により高齢者の居住の安定確保に関する法律も改正され、2025年10月1日に施行された。終身建物賃貸借制度の見直し、サービス付き高齢者向け住宅の目的外使用等に関する省令改正、高齢者の居住の安定確保に関する基本方針の改正(2025年7月18日公布・10月1日施行)などが行われた。サービス付き高齢者向け住宅情報提供システムは、2026年12月23日時点で緊急停止中と案内されている。問い合わせは登録事務局(03-6867-8535・10時〜12時と13時〜17時、土日祝日と年末年始を除く)。",
    "sources": [
     {
      "title": "国土交通省 サービス付き高齢者向け住宅",
      "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000005.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
-     "title": "厚生労働省 介護サービス情報公表システム サービス付き高齢者向け住宅について",
+     "title": "厚生労働省 介護サービス情報公表システム サービス付き高齢者向け住宅について(2026年12月23日時点で停止中)",
      "url": "https://www.kaigokensaku.mhlw.go.jp/publish_sumai/",
      "checked": "2026-11-26"
     },
     {
      "title": "千葉県 サービス付き高齢者向け住宅の登録基準",
      "url": "https://www.pref.chiba.lg.jp/juutaku/chintai/koureisha/satsuki-jutaku-kijun.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
-     "title": "サービス付き高齢者向け住宅情報提供システム 制度について",
+     "title": "サービス付き高齢者向け住宅情報提供システム 制度について(2026年12月23日時点で停止中)",
      "url": "https://www.satsuki-jutaku.mlit.go.jp/system.html",
      "checked": "2026-11-26"
     },
     {
      "title": "国土交通省 住宅確保要配慮者に対する賃貸住宅の供給の促進に関する法律等の一部を改正する法律について",
      "url": "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk7_000054.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -1108,27 +1108,27 @@ window.SEIDO_DATA = {
     "配偶者からの暴力から逃れている場合は、居場所が知られないよう配慮した対応が行われる",
     "児童福祉法上の対象は母と子の世帯で、父子世帯は対象外(住まいに困っている場合は生活困窮者の相談窓口や公営住宅が相談先になる)"
    ],
-   "recent": "2022年公布の改正児童福祉法(2024年4月1日施行)により、家庭生活に支障が生じている特定妊婦や出産後の母子等を対象とする妊産婦等生活援助事業が創設され、母子生活支援施設などが実施主体となって住居の提供や生活支援、児童の養育に関する相談・助言を行えるようになった。",
+   "recent": "2022年公布の改正児童福祉法(2024年4月1日施行)により、家庭生活に支障が生じている特定妊婦や出産後の母子等を対象とする妊産婦等生活援助事業が創設され、住居の提供や生活支援、児童の養育に関する相談・助言が行われるようになった。実施主体は都道府県・市・福祉事務所を設置する町村。",
    "sources": [
     {
      "title": "こども家庭庁 社会的養護の施設等について",
      "url": "https://www.cfa.go.jp/policies/shakaiteki-yougo/shisetsu-gaiyou",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "中央区 母子生活支援施設の入所",
      "url": "https://www.city.chuo.lg.jp/a0020/kosodate/kosodate/hitorioya/sumai/bosiseikatu.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "厚生労働省 児童福祉法等の一部を改正する法律(令和4年法律第66号)の概要",
      "url": "https://www.mhlw.go.jp/content/000994205.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "厚生労働省 福祉事務所",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/fukusijimusyo/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -1146,7 +1146,7 @@ window.SEIDO_DATA = {
     "iryo"
    ],
    "target": "公的医療保険(健康保険・国民健康保険・後期高齢者医療)に加入していて、同じ月の医療費の自己負担が所得に応じた上限額を超えた人。保険外の費用(差額ベッド代・入院時の食事代など)は対象外。",
-   "benefit": "ひと月(1日〜末日)の自己負担が上限額を超えた分が支給される。令和8年8月診療分からの月額上限は、70歳未満の場合、年収約1,160万円以上270,300円+(医療費-901,000円)×1%、年収約770万〜約1,160万円179,100円+(医療費-597,000円)×1%、年収約370万〜約770万円85,800円+(医療費-286,000円)×1%、年収約370万円以下61,500円、住民税非課税世帯36,900円。直近12か月で3回以上該当した場合の4回目以降(多数回該当)は140,100円/93,000円/44,400円/24,600円で従来額に据え置き。令和8年8月からは年単位の上限(年間上限・毎年8月〜翌年7月)も新設され、年収約1,160万円以上168万円、年収約770万〜約1,160万円111万円、年収約370万〜約770万円53万円、年収約370万円以下53万円、住民税非課税世帯29万円。70歳以上の外来特例(個人ごと)は一般区分で月22,000円(年間上限216,000円)、低所得II(住民税非課税)で月11,000円(年間上限96,000円)、低所得Iで月8,000円など。",
+   "benefit": "ひと月(1日〜末日)の自己負担が上限額を超えた分が支給される。令和8年8月診療分からの月額上限は、70歳未満の場合、年収約1,160万円以上270,300円+(医療費-901,000円)×1%、年収約770万〜約1,160万円179,100円+(医療費-597,000円)×1%、年収約370万〜約770万円85,800円+(医療費-286,000円)×1%、年収約370万円以下61,500円、住民税非課税世帯36,900円。直近12か月で3回以上該当した場合の4回目以降(多数回該当)は140,100円/93,000円/44,400円/24,600円で従来額に据え置き。令和8年8月からは年単位の上限(年間上限・毎年8月〜翌年7月)も新設され、年収約1,160万円以上168万円、年収約770万〜約1,160万円111万円、年収約370万〜約770万円53万円、年収約370万円以下53万円(標準報酬月額15万円以下(年収約200万円まで)と確認できた人は41万円)、住民税非課税世帯29万円。70歳以上の外来特例(個人ごと)は一般区分で月22,000円(年間上限216,000円)、低所得II(住民税非課税)で月11,000円(年間上限96,000円)、低所得Iで月8,000円など。",
    "window": "加入している公的医療保険の窓口(協会けんぽ都道府県支部・健康保険組合・市区町村の国民健康保険担当課・後期高齢者医療広域連合)",
    "phone": "",
    "documents": [
@@ -1166,24 +1166,25 @@ window.SEIDO_DATA = {
     "同じ世帯(同じ医療保険)の自己負担は合算できる場合がある。70歳未満は1つの医療機関で21,000円以上の自己負担のみ合算対象",
     "入院時の食事代や差額ベッド代など保険外の負担は対象外",
     "多数回該当(直近12か月で3回以上該当した場合の4回目以降)は令和8年8月以降も金額据え置き",
-    "受給できるかどうかや実際の上限額は所得区分の認定によるため、加入する医療保険への確認が確実"
+    "受給できるかどうかや実際の上限額は所得区分の認定によるため、加入する医療保険への確認が確実",
+    "年間上限を超えた分の払い戻しは、令和9年8月から申請できると協会けんぽが案内している"
    ],
-   "recent": "2025年に予定されていた自己負担限度額の引き上げは一旦見送られ、患者団体等が参加する専門委員会での議論を経て、令和8年(2026年)8月診療分から月額上限の見直しと年間上限の新設が実施される。多数回該当の金額は据え置き。令和9年(2027年)8月からは所得区分の細分化と、年収約200万円未満の課税世帯の多数回該当の額の引き下げ(厚生労働省は約25%の引き下げと説明)などが予定されている。",
+   "recent": "2025年に予定されていた自己負担限度額の引き上げは一旦見送られ、患者団体等が参加する専門委員会での議論を経て、令和8年(2026年)8月診療分から月額上限の見直しと年間上限の新設が実施された。多数回該当の金額は据え置き。令和9年(2027年)1月からは、療養・育児・介護と仕事を両立するための時短勤務などで報酬が大きく減った人について、標準報酬月額の特例が始まる予定。令和9年(2027年)8月からは所得区分の細分化と、年収約200万円未満の課税世帯の多数回該当の額の引き下げ(厚生労働省は約25%の引き下げと説明)などが予定されている。",
    "sources": [
     {
      "title": "厚生労働省 高額療養費制度を利用される皆さまへ",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "厚生労働省 高額療養費制度の見直しについて(患者負担割合及び自己負担限度額 令和8年8月〜)",
      "url": "https://www.mhlw.go.jp/content/001726232.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "全国健康保険協会 高額な医療費を支払ったとき(高額療養費)",
      "url": "https://www.kyoukaikenpo.or.jp/benefit/high_cost_medical_expenses/002/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -1227,12 +1228,12 @@ window.SEIDO_DATA = {
     {
      "title": "厚生労働省 マイナンバーカードの健康保険証利用について",
      "url": "https://www.mhlw.go.jp/stf/newpage_08277.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "全国健康保険協会 医療費が高額になりそうなとき(限度額適用認定証等)",
      "url": "https://www.kyoukaikenpo.or.jp/faq/benefit/003/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -1270,12 +1271,12 @@ window.SEIDO_DATA = {
     {
      "title": "厚生労働省 無料低額診療事業等に係る運用上の留意事項について(平成30年1月18日通知)",
      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc3134&dataType=1&pageNo=1",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "大阪府 無料低額診療事業について",
      "url": "https://www.pref.osaka.lg.jp/o090030/houjin/muryoteigaku/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -1324,37 +1325,37 @@ window.SEIDO_DATA = {
     {
      "title": "自立支援医療(精神通院医療)について(厚生労働省)",
      "url": "https://www.mhlw.go.jp/content/001507767.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "自立支援医療の患者負担の基本的な枠組み(厚生労働省)",
      "url": "https://www.mhlw.go.jp/content/001718390.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "自立支援医療制度の概要(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/jiritsu/gaiyo.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "自立支援医療(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/jiritsu/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "自立支援医療等における利用者負担区分の見直しについて(社会保障審議会障害者部会 第144回 資料3・厚生労働省)",
      "url": "https://www.mhlw.go.jp/content/12201000/001360391.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "自立支援医療(精神通院医療)(神戸市)",
      "url": "https://www.city.kobe.lg.jp/a37430/kenko/health/kokoro/yakudatiseido/tsuiniryo.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "自立支援医療(東京都福祉局)",
      "url": "https://www.fukushi.metro.tokyo.lg.jp/shougai/shogai/jiritsu",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -1399,22 +1400,22 @@ window.SEIDO_DATA = {
     {
      "title": "厚生労働省 令和8年4月時点の指定難病(告示番号1〜348)",
      "url": "https://www.mhlw.go.jp/stf/newpage_53881.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "難病情報センター 指定難病患者への医療費助成制度のご案内",
      "url": "https://www.nanbyou.or.jp/entry/5460",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "大阪市 指定難病医療費助成制度の概要について",
      "url": "https://www.city.osaka.lg.jp/kenko/page/0000428077.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "東京都難病ポータルサイト 難病医療費助成の助成内容",
      "url": "https://www.hokeniryo.metro.tokyo.lg.jp/kenkou/nanbyo/portal/seido/josei",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -1452,12 +1453,12 @@ window.SEIDO_DATA = {
     {
      "title": "全国健康保険協会 入院時食事療養費・入院時生活療養費",
      "url": "https://www.kyoukaikenpo.or.jp/benefit/mynumber_insurance_card/002/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "厚生労働省 入院時の食費・光熱水費について(社会保障審議会医療保険部会資料・令和7年11月20日)",
      "url": "https://www.mhlw.go.jp/content/12401000/001597708.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -1496,12 +1497,12 @@ window.SEIDO_DATA = {
     {
      "title": "厚生労働省 一部負担金の徴収猶予及び減免並びに保険医療機関等の一部負担金の取扱について(昭和34年保発第21号)",
      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb0616&dataType=1&pageNo=1",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "横浜市 一部負担金の減免及び徴収猶予",
      "url": "https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/kokuho/iryo/gennmenn20200304.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -1540,17 +1541,17 @@ window.SEIDO_DATA = {
     {
      "title": "全国健康保険協会 高額介護合算療養費",
      "url": "https://www.kyoukaikenpo.or.jp/benefit/high_cost_medical_expenses/003/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "e-Gov法令検索 国民健康保険法施行規則(第27条の28 高額介護合算療養費の支給申請に係る特例)",
      "url": "https://laws.e-gov.go.jp/law/333M50000100053",
-     "checked": "2026-12-08"
+     "checked": "2026-12-23"
     },
     {
      "title": "e-Gov法令検索 高齢者の医療の確保に関する法律施行規則(第71条の11 高額介護合算療養費の支給申請に係る特例)",
      "url": "https://laws.e-gov.go.jp/law/419M60000100129",
-     "checked": "2026-12-08"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -1591,17 +1592,17 @@ window.SEIDO_DATA = {
     {
      "title": "全国健康保険協会 高額な医療費を支払ったとき(特定疾病療養受療証)",
      "url": "https://www.kyoukaikenpo.or.jp/benefit/high_cost_medical_expenses/002/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "全国健康保険協会 健康保険特定疾病療養受療証交付申請書",
      "url": "https://www.kyoukaikenpo.or.jp/application_form/benefit/014/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "神戸市 特定疾病療養受療証",
      "url": "https://www.city.kobe.lg.jp/a52670/kurashi/support/insurance/kogakuryoyohi/tokuteisipei.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -1653,22 +1654,22 @@ window.SEIDO_DATA = {
     {
      "title": "小児慢性特定疾病情報センター 医療費助成の概要",
      "url": "https://www.shouman.jp/assist/outline",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "東京都福祉局 小児慢性特定疾病医療費助成制度の概要",
      "url": "https://www.fukushi.metro.tokyo.lg.jp/kodomo/kosodate/josei/syoman/top",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "長崎市 小児慢性特定疾病医療費の助成制度",
      "url": "https://www.city.nagasaki.lg.jp/site/e-kao/6503.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "福岡県 小児慢性特定疾病医療費助成制度のご案内",
      "url": "https://www.pref.fukuoka.lg.jp/contents/syouman-fukuoka1.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -1717,17 +1718,17 @@ window.SEIDO_DATA = {
     {
      "title": "横浜市 未熟児養育医療給付制度",
      "url": "https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/kenko-iryo/iryohijosei/yoiku-2019.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "東京都福祉局 未熟児の養育医療",
      "url": "https://www.fukushi.metro.tokyo.lg.jp/kodomo/kosodate/josei/mijukuji",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "厚生労働省 未熟児養育事業の実施について(昭和62年児発第668号)",
      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta9644&dataType=1&pageNo=1",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -1774,17 +1775,17 @@ window.SEIDO_DATA = {
     {
      "title": "全国健康保険協会 医療費の立替(療養費)",
      "url": "https://www.kyoukaikenpo.or.jp/benefit/medical_expenses/001/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "全国健康保険協会 健康保険療養費支給申請書(立替払等、治療用装具)",
      "url": "https://www.kyoukaikenpo.or.jp/application_form/benefit/002/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "全国健康保険協会 健康保険給付について(健康保険給付の時効)",
      "url": "https://www.kyoukaikenpo.or.jp/faq/benefit/001/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -1824,17 +1825,17 @@ window.SEIDO_DATA = {
     {
      "title": "全国健康保険協会 移送費",
      "url": "https://www.kyoukaikenpo.or.jp/benefit/transfer_cost/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "全国健康保険協会 健康保険給付について(健康保険給付の時効)",
      "url": "https://www.kyoukaikenpo.or.jp/faq/benefit/001/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "厚生労働省 健康保険の移送費の支給の取扱いについて(平成6年保険発第119号)",
      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb0348&dataType=1&pageNo=1",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -1881,12 +1882,12 @@ window.SEIDO_DATA = {
     {
      "title": "東京都福祉局 入院助産(出産費用の助成)",
      "url": "https://www.fukushi.metro.tokyo.lg.jp/kodomo/shussan/josan",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "横浜市 助産制度",
      "url": "https://www.city.yokohama.lg.jp/kosodate-kyoiku/oyakokenko/ninshin/josanseido.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -1931,27 +1932,27 @@ window.SEIDO_DATA = {
     {
      "title": "令和8年8月1日からの基本手当日額等の適用について（厚生労働省）",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000160564_00050.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "雇用保険の基本手当（失業給付）を受給される皆さまへ（厚生労働省リーフレット・令和8年8月1日改定）",
      "url": "https://www.mhlw.go.jp/content/001726934.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "基本手当について（ハローワークインターネットサービス）",
      "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "雇用保険の具体的な手続き（ハローワークインターネットサービス）",
      "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_procedure.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "自己都合離職者の給付制限の見直し（厚生労働省）",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000160564_00045.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -1997,17 +1998,17 @@ window.SEIDO_DATA = {
     {
      "title": "傷病手当金｜給付と手続き（全国健康保険協会）",
      "url": "https://www.kyoukaikenpo.or.jp/benefit/injury_and_sickness_allowance/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "e-Gov法令検索 健康保険法（第99条＝傷病手当金の支給・額・通算1年6月の支給期間、第104条＝資格喪失後の継続給付、第108条＝報酬との調整）",
      "url": "https://laws.e-gov.go.jp/law/211AC0000000070",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "令和4年1月1日から健康保険の傷病手当金の支給期間が通算化されます（厚生労働省）",
      "url": "https://www.mhlw.go.jp/stf/newpage_22308.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -2046,39 +2047,39 @@ window.SEIDO_DATA = {
     "保険料は全額事業主負担で、労働者に加入手続きや保険料負担はない",
     "勤務先が労災の手続きに協力しない場合でも、労働者本人が労働基準監督署に直接相談・請求できる",
     "健康保険と労災保険は併用できない。仕事が原因の傷病を健康保険で受診した場合は切替えの手続きが必要になる",
-    "電話相談は労災保険相談ダイヤル（0570-006031、平日8:30〜17:15）"
+    "電話相談は労災保険相談ダイヤル（0570-006031、平日8:30〜17:15、祝日・年末年始を除く）"
    ],
    "recent": "令和6年11月1日から、特定受託事業に従事するフリーランスが労災保険の特別加入の対象に追加された。令和9年4月1日から、遺族補償年金等を受けられる遺族の要件のうち、夫にだけ課されていた年齢・障害の要件がなくなり(妻と同じ扱い)、遺族が1人の場合の年金額は一律で給付基礎日額の175日分になる。また、業務との関係を容易に判断できない疾病として政令で定めるものは、療養補償給付・休業補償給付などの請求権の時効が2年から5年に延びる(労働者災害補償保険法等の一部を改正する法律・令和8年法律第60号、令和8年7月17日公布)。",
    "sources": [
     {
      "title": "休業（補償）等給付の計算方法（厚生労働省 労災保険FAQ）",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000154476.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "療養（補償）等給付の請求手続（厚生労働省）",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyousei/rousai/040325-14.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "労災保険給付の種類（佐賀労働局）",
      "url": "https://jsite.mhlw.go.jp/saga-roudoukyoku/hourei_seido_tetsuzuki/rousai_hoken/rousai/rousai02.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "フリーランスの労災保険特別加入（令和6年11月から）（厚生労働省リーフレット）",
      "url": "https://www.mhlw.go.jp/content/001250166.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "e-Gov法令検索 労働者災害補償保険法(令和8年法律第60号による改正・令和9年4月1日施行分)",
      "url": "https://laws.e-gov.go.jp/law/322AC0000000050",
-     "checked": "2026-12-08"
+     "checked": "2026-12-23"
     },
     {
      "title": "厚生労働省 労働者災害補償保険法等の一部を改正する法律案の概要",
      "url": "https://www.mhlw.go.jp/content/001686244.pdf",
-     "checked": "2026-12-08"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -2086,7 +2087,7 @@ window.SEIDO_DATA = {
     "労災",
     "仕事中のけが"
    ],
-   "phoneNote": "労災保険相談ダイヤル 平日8:30〜17:15"
+   "phoneNote": "労災保険相談ダイヤル 平日8:30〜17:15(祝日・年末年始を除く)"
   },
   {
    "id": "kyushokusha-shien",
@@ -2121,7 +2122,7 @@ window.SEIDO_DATA = {
     {
      "title": "求職者支援制度のご案内（厚生労働省）",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyushokusha_shien/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -2158,12 +2159,12 @@ window.SEIDO_DATA = {
     {
      "title": "未払賃金の立替払制度の概要（独立行政法人労働者健康安全機構）",
      "url": "https://www.johas.go.jp/financial/unpaid-wage-payment/unpaid-wage-overview/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "未払賃金立替払制度の概要と実績（厚生労働省）",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/shinsai_rousaihoshouseido/tatekae/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -2205,27 +2206,27 @@ window.SEIDO_DATA = {
     {
      "title": "就職促進給付（ハローワークインターネットサービス）",
      "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_stepup.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "就職促進給付に関するQ＆A（東京労働局・ハローワーク）",
      "url": "https://jsite.mhlw.go.jp/tokyo-hellowork/kakushu_jouhou/koyouhoken/koyouhoken/QA/syuusyokusokusinnkyuufu_QA.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "再就職手当支給申請書（ハローワークインターネットサービス 電子申請）",
      "url": "https://hoken.hellowork.mhlw.go.jp/static/saishu_teate.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "就業促進定着手当支給申請書（ハローワークインターネットサービス 電子申請）",
      "url": "https://hoken.hellowork.mhlw.go.jp/static/shugyosokushinteichaku.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "雇用保険法等の一部を改正する法律について（令和6年5月17日基発0517第1号・職発0517第4号／厚生労働省法令等データベース）",
      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc8538&dataType=1&pageNo=1",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -2270,22 +2271,22 @@ window.SEIDO_DATA = {
     {
      "title": "ハロートレーニング（離職者訓練・求職者支援訓練）（厚生労働省）",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/rishokusha.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "職業支援・給付金などについて知る（厚生労働省 ハロトレ特設サイト）",
      "url": "https://www.mhlw.go.jp/hellotraining/support/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "基本手当について（ハローワークインターネットサービス）",
      "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "令和7年4月以降に教育訓練等を受ける場合、給付制限が解除されます（香川労働局・ハローワーク）",
      "url": "https://jsite.mhlw.go.jp/kagawa-hellowork/zyuuyou_kussyon_00004.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -2329,22 +2330,22 @@ window.SEIDO_DATA = {
     {
      "title": "高年齢求職者給付金の支給を受けることができる方には（北海道労働局・ハローワーク）",
      "url": "https://jsite.mhlw.go.jp/hokkaido-hellowork/list/sapporo/kyusyokusya/hokenzyukyu/kourei/1.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "基本手当について(高年齢求職者給付金について)（ハローワークインターネットサービス・厚生労働省）",
      "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_basicbenefit.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "求職者給付に関するQ＆A（東京労働局・ハローワーク）",
      "url": "https://jsite.mhlw.go.jp/tokyo-hellowork/kakushu_jouhou/koyouhoken/koyouhoken/QA/kyuusyokusyakyuufu_QA.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "年金と雇用保険の失業給付との調整（日本年金機構）",
      "url": "https://www.nenkin.go.jp/service/jukyu/seido/roureinenkin/koyou-chosei/20140421-03.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -2388,17 +2389,17 @@ window.SEIDO_DATA = {
     {
      "title": "受給期間の延長申請について（兵庫労働局）",
      "url": "https://jsite.mhlw.go.jp/hyogo-roudoukyoku/roudoukyoku/_105009/_111627_00165.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "求職者給付に関するQ＆A（東京労働局・ハローワーク）",
      "url": "https://jsite.mhlw.go.jp/tokyo-hellowork/kakushu_jouhou/koyouhoken/koyouhoken/QA/kyuusyokusyakyuufu_QA.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "受給期間の延長（大阪労働局）",
      "url": "https://jsite.mhlw.go.jp/osaka-roudoukyoku/hourei_seido_tetsuzuki/koyou_hoken/hourei_seido/situgyo/minasama/entyo.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -2425,8 +2426,8 @@ window.SEIDO_DATA = {
     "労働金庫が指定する申込書類・本人確認書類"
    ],
    "steps": [
-    "ハローワークで職業訓練受講給付金の支給決定を受ける",
     "ハローワークで貸付要件の確認を申請し、求職者支援資金融資要件確認書の交付を受ける",
+    "ハローワークで職業訓練受講給付金の支給決定を受ける",
     "確認書などの必要書類を持って、ハローワークが案内する労働金庫の窓口で貸付を申し込む",
     "労働金庫の審査を経て、指定口座に貸付金が振り込まれる"
    ],
@@ -2440,7 +2441,7 @@ window.SEIDO_DATA = {
     {
      "title": "求職者支援制度のご案内（厚生労働省）",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyushokusha_shien/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -2479,12 +2480,12 @@ window.SEIDO_DATA = {
     {
      "title": "身体障害者手帳(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/shougaishatechou/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "身体障害者手帳制度の概要(厚生労働省)",
      "url": "https://www.mhlw.go.jp/bunya/shougaihoken/shougaishatechou/dl/gaiyou.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -2520,17 +2521,17 @@ window.SEIDO_DATA = {
     {
      "title": "療育手帳制度について(昭和48年厚生省発児第156号・厚生労働省法令等データベース)",
      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta9476&dataType=1&pageNo=1",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "障害者手帳(国立障害者リハビリテーションセンター)",
      "url": "https://www.rehab.go.jp/ddis/system/supportact/handycapped/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "療育手帳の在り方の検討状況について(社会保障審議会障害者部会 第147回 資料2・厚生労働省)",
      "url": "https://www.mhlw.go.jp/content/12201000/001509397.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -2567,37 +2568,37 @@ window.SEIDO_DATA = {
     "手帳の表紙には「障害者手帳」とのみ記載されている",
     "等級は障害年金の等級とは別に判定される"
    ],
-   "recent": "2025年4月1日から、JRグループ(JR各社)で精神障害者割引制度が始まった。対象は、手帳の旅客運賃減額欄に第1種または第2種の記載がある人で、東京都などの案内では、1級が第1種、2級・3級が第2種とされている。1人で乗る場合は、第1種・第2種とも、片道の営業キロが100キロを超える区間の普通乗車券が5割引になる。第1種の人が介護者と一緒に乗る場合は、本人と介護者1名の普通乗車券・回数乗車券・普通急行券・定期乗車券が5割引になる。第2種の人が介護者と一緒に乗る場合は、本人が12歳未満のときに限り、定期乗車券が5割引になる(割引となる介護者は1名)。減額欄に記載のある手帳がないと割引のきっぷは買えず、乗車の際も手帳を持ち、係員から求められたら示すこととされている。この欄の記載がない手帳は、市区町村などの窓口でシールやスタンプなどによる記載を受けられる場合があり、窓口・方法・時期は自治体により異なる。",
+   "recent": "2025年4月1日から、JRグループ(JR各社)で精神障害者割引制度が始まった。対象は、手帳の旅客運賃減額欄に第1種または第2種の記載がある人で、東京都などの案内では、1級が第1種、2級・3級が第2種とされている。1人で乗る場合は、第1種・第2種とも、片道の営業キロが100キロを超える区間の普通乗車券が5割引になる。第1種の人が介護者と一緒に乗る場合は、本人と介護者1名の普通乗車券・回数乗車券・普通急行券・定期乗車券が5割引になる(小児の定期乗車券は割引されない)。第2種の人が介護者と一緒に乗る場合は、本人が12歳未満のときに限り、介護者の定期乗車券が5割引になる(割引となる介護者は1名)。減額欄に記載のある手帳がないと割引のきっぷは買えず、乗車の際も手帳を持ち、係員から求められたら示すこととされている。この欄の記載がない手帳は、市区町村などの窓口でシールやスタンプなどによる記載を受けられる場合があり、窓口・方法・時期は自治体により異なる。",
    "sources": [
     {
      "title": "障害者手帳・障害年金(こころの情報サイト・国立精神・神経医療研究センター)",
      "url": "https://kokoro.ncnp.go.jp/support_certificate.php",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "障害者手帳について(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/techou.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "JR運賃精神障害者割引制度の導入について(姫路市)",
      "url": "https://www.city.himeji.lg.jp/kurashi/0000029437.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "鉄道運賃の割引(横浜市)",
      "url": "https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fukushi/annai/gaishutsu/kotsu/jr.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "精神障害者に対する旅客鉄道株式会社等の旅客運賃の割引について(東京都福祉局)",
      "url": "https://www.fukushi.metro.tokyo.lg.jp/shougai/nichijo/seishintetyou/ryokakuunchinwaribiki",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "精神障害者に対する旅客鉄道株式会社等の旅客運賃割引について(兵庫県)",
      "url": "https://web.pref.hyogo.lg.jp/kf21/tetyou.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -2645,27 +2646,27 @@ window.SEIDO_DATA = {
     {
      "title": "令和8年度の年金額および年金生活者支援給付金支給金額の改定について(日本年金機構)",
      "url": "https://www.nenkin.go.jp/tokusetsu/nenkingakutou_kaitei.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "障害年金ガイド 令和8年度版(日本年金機構)",
      "url": "https://www.nenkin.go.jp/service/pamphlet/kyufu.files/LK03-2.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "障害基礎年金の受給要件・請求時期・年金額(日本年金機構)",
      "url": "https://www.nenkin.go.jp/service/jukyu/seido/shougainenkin/jukyu-yoken/20150514.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "障害厚生年金の受給要件・請求時期・年金額(日本年金機構)",
      "url": "https://www.nenkin.go.jp/service/jukyu/seido/shougainenkin/jukyu-yoken/20150401-02.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "20歳前の傷病による障害基礎年金にかかる支給制限等(日本年金機構)",
      "url": "https://www.nenkin.go.jp/service/jukyu/seido/shougainenkin/jukyu-yoken/20200805.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -2706,12 +2707,12 @@ window.SEIDO_DATA = {
     {
      "title": "障害年金生活者支援給付金の概要(日本年金機構)",
      "url": "https://www.nenkin.go.jp/service/jukyu/seido/sonota-kyufu/shienkyufukin/syougai.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "令和8年4月分からの年金額等について(日本年金機構)",
      "url": "https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202604/0401.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -2749,7 +2750,7 @@ window.SEIDO_DATA = {
     {
      "title": "特別障害者手当について(厚生労働省)",
      "url": "https://www.mhlw.go.jp/bunya/shougaihoken/jidou/tokubetsu.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -2787,7 +2788,7 @@ window.SEIDO_DATA = {
     {
      "title": "障害児福祉手当について(厚生労働省)",
      "url": "https://www.mhlw.go.jp/bunya/shougaihoken/jidou/hukushi.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -2828,17 +2829,17 @@ window.SEIDO_DATA = {
     {
      "title": "障害福祉サービスについて(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/service/naiyou.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "障害者の利用者負担(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/service/hutan1.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "障害福祉サービスの利用について(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000096052.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -2876,17 +2877,17 @@ window.SEIDO_DATA = {
     {
      "title": "障害福祉サービスについて(就労系サービスの内容)(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/service/naiyou.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "令和6年度工賃(賃金)の実績について(厚生労働省)",
      "url": "https://www.mhlw.go.jp/content/12200000/001637154.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "就労選択支援に係る通知(令和7年3月31日・厚生労働省)",
      "url": "https://www.mhlw.go.jp/content/001473458.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -2925,12 +2926,12 @@ window.SEIDO_DATA = {
     {
      "title": "補装具費支給制度の概要(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/yogu/hosouguhisikyuuseido.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "障害児の補装具費支給制度の所得制限撤廃について(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/shougaijishien/shisaku/hosougu",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -2967,7 +2968,7 @@ window.SEIDO_DATA = {
     {
      "title": "日常生活用具給付等事業の概要(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/yogu/seikatsu.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -3010,22 +3011,22 @@ window.SEIDO_DATA = {
     {
      "title": "特別児童扶養手当について(厚生労働省)",
      "url": "https://www.mhlw.go.jp/bunya/shougaihoken/jidou/huyou.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "令和8年度の特別児童扶養手当等について(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/newpage_71570.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "特別児童扶養手当(大阪府)",
      "url": "https://www.pref.osaka.lg.jp/o090135/kateishien/teate/tokubetsujihu.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "特別児童扶養手当について(福岡県)",
      "url": "https://www.pref.fukuoka.lg.jp/contents/tokuji-24-1.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -3073,22 +3074,22 @@ window.SEIDO_DATA = {
     {
      "title": "利用者負担の仕組み(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/shougaijishien/shisaku/futan",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "就学前障害児の発達支援の無償化について(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/shougaijishien/shisaku/mushouka/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "障害児支援施策(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/shougaijishien/shisaku",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "児童福祉法等の一部を改正する法律(令和4年法律第66号)の概要(厚生労働省)",
      "url": "https://www.mhlw.go.jp/content/000994205.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -3131,12 +3132,12 @@ window.SEIDO_DATA = {
     {
      "title": "意思疎通支援(厚生労働省)",
      "url": "https://www.mhlw.go.jp/bunya/shougaihoken/sanka/shien.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "市町村対象事業一覧(地域生活支援事業・厚生労働省)",
      "url": "https://www.mhlw.go.jp/bunya/shougaihoken/chiiki/taisho.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -3180,17 +3181,17 @@ window.SEIDO_DATA = {
     {
      "title": "市町村対象事業一覧(地域生活支援事業・厚生労働省)",
      "url": "https://www.mhlw.go.jp/bunya/shougaihoken/chiiki/taisho.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "成年後見制度利用促進(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000202622.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "成年後見制度利用支援事業の適切な実施について(事務連絡・厚生労働省)",
      "url": "https://www.mhlw.go.jp/content/001001934.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -3238,17 +3239,17 @@ window.SEIDO_DATA = {
     {
      "title": "しょうがい共済制度のごあんない(独立行政法人福祉医療機構)",
      "url": "https://www.wam.go.jp/hp/guide-fuyou-outline-tabid-245/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "障害者扶養共済制度(しょうがい共済)(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000195619.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "心身障害者扶養保険事業(独立行政法人福祉医療機構)",
      "url": "https://www.wam.go.jp/hp/cat/sinsinsyogaihoken/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -3285,17 +3286,17 @@ window.SEIDO_DATA = {
     {
      "title": "障害のある人に対する相談支援について(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/service/soudan_shien.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "基幹相談支援センターについて(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/service/kikan.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "障害者の日常生活及び社会生活を総合的に支援するための法律等の一部を改正する法律の概要(厚生労働省)",
      "url": "https://www.mhlw.go.jp/content/001081033.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -3328,29 +3329,35 @@ window.SEIDO_DATA = {
    "notes": [
     "認定の有効期間は新規が原則6か月(状態により3〜12か月)、更新が原則12か月(状態により3〜48か月)で、期限前に更新申請が必要になる",
     "非該当となった場合や認定前の段階でも、地域包括支援センターで利用できる支援について相談できる",
-    "自己負担割合(1〜3割)は所得により毎年判定され、負担割合証で確認できる"
+    "自己負担割合(1〜3割)は所得により毎年判定され、負担割合証で確認できる",
+    "介護の事業所を探せる国の「介護サービス情報公表システム」は、不正アクセスへの対応のため2026年12月12日から止まっている(12月23日時点。再開の時期は未定)。事業所の情報は、市区町村の窓口や地域包括支援センターに聞くことができる"
    ],
    "recent": "2024年度(令和6年度)に介護報酬改定が行われた。さらに2026年度(令和8年度)にも介護職員の処遇改善などを中心とする臨時の介護報酬改定が行われ、2026年8月からは介護保険施設等の食費の基準費用額が1日1,445円から1,545円に引き上げられた。",
    "sources": [
     {
-     "title": "介護保険の解説「介護保険制度について」(厚生労働省 介護サービス情報公表システム)",
+     "title": "介護保険の解説「介護保険制度について」(厚生労働省 介護サービス情報公表システム)(2026年12月23日時点で停止中)",
      "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/about.html",
      "checked": "2026-11-26"
     },
     {
-     "title": "介護保険の解説「サービス利用までの流れ」(厚生労働省 介護サービス情報公表システム)",
+     "title": "介護保険の解説「サービス利用までの流れ」(厚生労働省 介護サービス情報公表システム)(2026年12月23日時点で停止中)",
      "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/flow.html",
      "checked": "2026-11-26"
     },
     {
-     "title": "介護保険の解説「サービスにかかる利用料」(厚生労働省 介護サービス情報公表システム)",
+     "title": "介護保険の解説「サービスにかかる利用料」(厚生労働省 介護サービス情報公表システム)(2026年12月23日時点で停止中)",
      "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
      "checked": "2026-11-26"
     },
     {
      "title": "令和8年度介護報酬改定に関する審議報告(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/newpage_67625.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
+    },
+    {
+     "title": "介護サービス情報公表システム及び電子請求受付システムへの不正アクセス事案について(厚生労働省・2026年12月18日)",
+     "url": "https://www.mhlw.go.jp/stf/newpage_78152.html",
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -3389,24 +3396,24 @@ window.SEIDO_DATA = {
    "recent": "2021年8月に高所得世帯の上限区分が見直されて以降、月額上限の金額そのものは変わっていない。一方で2026年(令和8年)8月1日から、住民税非課税世帯のうち個人15,000円の区分(第2段階)の判定基準が、課税年金収入額とその他の合計所得金額の合計80.9万円以下から82.65万円以下に引き上げられた。老齢基礎年金(満額)の額が従来の基準額を上回ったことへの対応とされている。",
    "sources": [
     {
-     "title": "介護保険の解説「サービスにかかる利用料」(厚生労働省 介護サービス情報公表システム)",
+     "title": "介護保険の解説「サービスにかかる利用料」(厚生労働省 介護サービス情報公表システム)(2026年12月23日時点で停止中)",
      "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
      "checked": "2026-11-26"
     },
     {
      "title": "高額介護(予防)サービス費等の支給制度(北九州市)",
      "url": "https://www.city.kitakyushu.lg.jp/contents/924_11142.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
-     "title": "高額介護サービス費(利用者負担が高額になったとき)(京都市)",
-     "url": "https://www.city.kyoto.lg.jp/hokenfukushi/page/0000060820.html",
-     "checked": "2026-11-26"
+     "title": "京都市 高額介護サービス費(償還払い)",
+     "url": "https://www.city.kyoto.lg.jp/hokenfukushi/page/0000265296.html",
+     "checked": "2026-12-23"
     },
     {
      "title": "介護サービス利用者負担額の軽減制度(札幌市)",
      "url": "https://www.city.sapporo.jp/kaigo/k100citizen/k143keigen.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -3445,29 +3452,29 @@ window.SEIDO_DATA = {
    "recent": "2024年8月に居住費の基準費用額等が見直された。さらに2026年8月1日から、食費の基準費用額が1日1,445円から1,545円に引き上げられ、第3段階①・②の食費負担限度額の引き上げ(680円・1,420円)、第3段階②の居住費負担限度額の引き上げ、所得段階の判定基準の見直し(80.9万円から82.65万円)が行われた。",
    "sources": [
     {
-     "title": "介護保険の解説「サービスにかかる利用料」(厚生労働省 介護サービス情報公表システム)",
+     "title": "介護保険の解説「サービスにかかる利用料」(厚生労働省 介護サービス情報公表システム)(2026年12月23日時点で停止中)",
      "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/fee.html",
      "checked": "2026-11-26"
     },
     {
      "title": "令和8年8月1日より介護保険施設等における食費・居住費が変更となります(桜川市)",
      "url": "https://www.city.sakuragawa.lg.jp/fukushi_kenkou/kaigo_hoken/page010281.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "令和8年8月からの介護保険制度の見直しについて(負担限度額)(小美玉市)",
      "url": "https://www.city.omitama.lg.jp/0039/info-0000012523-0.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "介護保険施設等の食費・居住費負担額の軽減制度(東京都北区)",
      "url": "https://www.city.kita.lg.jp/socialcare-health/nursing/1001827/1001836.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "負担限度額認定(施設を利用した場合の居住費・食費の減額)(江東区)",
      "url": "https://www.city.koto.lg.jp/212105/fukushi/kaigohoken/genmen/6541.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -3505,17 +3512,17 @@ window.SEIDO_DATA = {
     {
      "title": "雇用継続給付(介護休業給付)(ハローワークインターネットサービス)",
      "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_continue.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "育児・介護休業法 改正のポイント(厚生労働省 仕事と介護の両立支援)",
      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/koyou_roudou/koyoukintou/ryouritsu/kaigo/law-amendment",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "育児・介護休業法について(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000130583.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -3542,17 +3549,18 @@ window.SEIDO_DATA = {
    "notes": [
     "センターの名称・愛称は市区町村により異なる場合がある",
     "要介護認定の結果が非該当の場合や、介護が始まる前の心配ごとの段階でも相談先になる",
-    "ヤングケアラーを含む家族介護者の相談にも対応する地域の窓口として案内されることがある(体制は市区町村により異なる)"
+    "ヤングケアラーを含む家族介護者の相談にも対応する地域の窓口として案内されることがある(体制は市区町村により異なる)",
+    "介護の事業所を探せる国の「介護サービス情報公表システム」は、不正アクセスへの対応のため2026年12月12日から止まっている(12月23日時点。再開の時期は未定)。事業所の情報は、市区町村の窓口や地域包括支援センターに聞くことができる"
    ],
    "recent": "",
    "sources": [
     {
      "title": "地域包括支援センターについて(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/chiiki-houkatsu/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
-     "title": "介護保険の解説「サービス利用までの流れ」(厚生労働省 介護サービス情報公表システム)",
+     "title": "介護保険の解説「サービス利用までの流れ」(厚生労働省 介護サービス情報公表システム)(2026年12月23日時点で停止中)",
      "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/flow.html",
      "checked": "2026-11-26"
     }
@@ -3592,12 +3600,12 @@ window.SEIDO_DATA = {
     {
      "title": "住宅改修費・福祉用具購入費の支給に関する手続き(長浜市)",
      "url": "https://www.city.nagahama.lg.jp/0000002619.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "介護保険住宅改修費の支給(北九州市)",
      "url": "https://www.city.kitakyushu.lg.jp/contents/16800539.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -3629,34 +3637,35 @@ window.SEIDO_DATA = {
     "サービスの種類・名称・利用者負担・実施状況は市区町村により異なる",
     "基本チェックリストによる事業対象者が利用できるのは総合事業のサービスに限られ、福祉用具貸与や訪問看護などの介護予防給付を利用するには要支援の認定が必要になる",
     "事業対象者として利用を始めた後でも、状態に応じて改めて要介護(要支援)認定を申請できる",
-    "一般介護予防事業(通いの場・体操教室など)は、認定や基本チェックリストがなくても参加できる"
+    "一般介護予防事業(通いの場・体操教室など)は、認定や基本チェックリストがなくても参加できる",
+    "介護の事業所を探せる国の「介護サービス情報公表システム」は、不正アクセスへの対応のため2026年12月12日から止まっている(12月23日時点。再開の時期は未定)。事業所の情報は、市区町村の窓口や地域包括支援センターに聞くことができる"
    ],
    "recent": "2024年3月29日に「介護予防・日常生活支援総合事業の適切かつ有効な実施を図るための指針」(厚生労働省告示第168号)が定められ、サービス・活動事業と一般介護予防事業の内容や対象者(居宅要支援被保険者、基本チェックリスト該当者、継続利用要介護者)が整理された。2024年度から2026年度は第9期介護保険事業計画の期間にあたる。",
    "sources": [
     {
-     "title": "介護予防・日常生活支援総合事業のサービス利用の流れ(厚生労働省 介護サービス情報公表システム)",
+     "title": "介護予防・日常生活支援総合事業のサービス利用の流れ(厚生労働省 介護サービス情報公表システム)(2026年12月23日時点で停止中)",
      "url": "https://www.kaigokensaku.mhlw.go.jp/commentary/flow_synthesis.html",
      "checked": "2026-11-26"
     },
     {
      "title": "介護予防・日常生活支援総合事業(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000192992.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "介護予防・日常生活支援総合事業の適切かつ有効な実施を図るための指針(令和6年3月29日厚生労働省告示第168号)",
      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00013320&dataType=0&pageNo=1",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "介護予防・日常生活支援総合事業(札幌市)",
      "url": "https://www.city.sapporo.jp/kaigo/sougoujigyou/sougoujigyou.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "介護予防・日常生活支援総合事業(神戸市)",
      "url": "https://www.city.kobe.lg.jp/a46210/business/annaitsuchi/kaigoservice/sougouzigyou/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -3693,19 +3702,20 @@ window.SEIDO_DATA = {
     "自動排泄処理装置は、要支援1・2と要介護1・2・3の人は原則として保険給付の対象にならない",
     "上記の制限には例外的に給付が認められる取り扱いがあり、判断や手続きは市区町村により異なる",
     "固定用スロープ、歩行器(歩行車を除く)、単点杖(松葉づえを除く)、多点杖は貸与と購入のどちらかを選べるため、ケアマネジャーや福祉用具専門相談員から説明を受けたうえで選択する",
-    "貸与の費用は要介護度ごとの区分支給限度基準額に含まれ、他のサービスとの合計が限度額を超えた分は全額自己負担になる"
+    "貸与の費用は要介護度ごとの区分支給限度基準額に含まれ、他のサービスとの合計が限度額を超えた分は全額自己負担になる",
+    "介護の事業所を探せる国の「介護サービス情報公表システム」は、不正アクセスへの対応のため2026年12月12日から止まっている(12月23日時点。再開の時期は未定)。事業所の情報は、市区町村の窓口や地域包括支援センターに聞くことができる"
    ],
    "recent": "2024年(令和6年)4月1日から、固定用スロープ、歩行器(歩行車を除く)、単点杖(松葉づえを除く)、多点杖について、貸与と購入(特定福祉用具販売)のいずれかを利用者が選択できる選択制が導入された。選択にあたっては、ケアマネジャーや福祉用具専門相談員が利用者に提案することとされている。",
    "sources": [
     {
-     "title": "どんなサービスがあるの? 福祉用具貸与(厚生労働省 介護サービス情報公表システム)",
+     "title": "どんなサービスがあるの? 福祉用具貸与(厚生労働省 介護サービス情報公表システム)(2026年12月23日時点で停止中)",
      "url": "https://www.kaigokensaku.mhlw.go.jp/publish/group21.html",
      "checked": "2026-11-26"
     },
     {
      "title": "福祉用具・住宅改修(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000212398.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -3718,7 +3728,7 @@ window.SEIDO_DATA = {
     "kaigo"
    ],
    "target": "認知症またはその疑いのある本人と、その家族が対象になる。診断を受けていない段階で「もの忘れが心配」「受診をどう勧めればよいか分からない」という相談でも利用できる。65歳未満で発症する若年性認知症についての相談を受け付ける窓口もある。",
-   "benefit": "地域包括支援センターは市町村が設置する高齢者の総合相談窓口で、認知症に関する相談を受け、必要に応じて専門機関につなぐ。認知症疾患医療センターは都道府県・指定都市が指定する専門医療機関で、鑑別診断、行動・心理症状(BPSD)や身体合併症への対応、専門医療相談、地域の医療機関の紹介などを行う(基幹型・地域型・診療所型の類型がある)。認知症初期集中支援チームは、医療・介護の専門職が自宅を訪問し、受診の勧奨、医療・介護サービスの導入や調整、家族支援などをおおむね6か月以内の期間で集中的に行う。認知症地域支援推進員は相談対応や地域のネットワークづくりを担う。認知症カフェは、認知症の人と家族が地域の人や専門職と情報を共有し交流できる場。このほか電話相談として、公益社団法人認知症の人と家族の会による「認知症に関する電話相談」(0120-294-456。受付は月曜から金曜の午前10時から午後3時、祝日を除く)と、認知症介護研究・研修大府センターによる「若年性認知症専用コールセンター」(0800-100-2707。受付は月曜から土曜の午前10時から午後3時で、水曜日は午後7時まで。年末年始・祝日を除く)がある。",
+   "benefit": "地域包括支援センターは市町村が設置する高齢者の総合相談窓口で、認知症に関する相談を受け、必要に応じて専門機関につなぐ。認知症疾患医療センターは都道府県・指定都市が指定する専門医療機関で、鑑別診断、行動・心理症状(BPSD)や身体合併症への対応、専門医療相談、地域の医療機関の紹介などを行う(基幹型・地域型・診療所型の類型がある)。認知症初期集中支援チームは、医療・介護の専門職が自宅を訪問し、受診の勧奨、医療・介護サービスの導入や調整、家族支援などをおおむね6か月以内の期間で集中的に行う。認知症地域支援推進員は相談対応や地域のネットワークづくりを担う。認知症カフェは、認知症の人と家族が地域の人や専門職と情報を共有し交流できる場。このほか電話相談として、公益社団法人認知症の人と家族の会による「認知症に関する電話相談」(0120-294-456。携帯電話・PHSからは050-5358-6578で通話は有料。受付は月曜から金曜の午前10時から午後3時、祝日を除く)と、認知症介護研究・研修大府センターによる「若年性認知症専用コールセンター」(0800-100-2707。受付は月曜から土曜の午前10時から午後3時で、水曜日は午後7時まで。年末年始・祝日を除く)がある。",
    "window": "住所地を担当する地域包括支援センター(市区町村の高齢者福祉・介護保険担当窓口でも相談できる)。専門的な診断は認知症疾患医療センターやもの忘れ外来。電話での相談は、認知症の人と家族の会の電話相談(平日10〜15時・祝日除く)でも受けられる。",
    "phone": "0120-294-456",
    "documents": [
@@ -3742,17 +3752,17 @@ window.SEIDO_DATA = {
     {
      "title": "認知症に関する相談について(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000076236_00003.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "認知症に関する相談窓口(大阪府)",
      "url": "https://www.pref.osaka.lg.jp/o090090/kaigoshien/ninnshishou-gyakutai/soudan.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "認知症施策推進基本計画(令和6年12月・厚生労働省)",
      "url": "https://www.mhlw.go.jp/content/001344090.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "認知症疾患医療センターについて(愛知県)",
@@ -3800,22 +3810,22 @@ window.SEIDO_DATA = {
     {
      "title": "市町村・都道府県における高齢者虐待への対応と養護者支援について(国マニュアル)(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000200478_00002.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "高齢者虐待とは(大阪府)",
      "url": "https://www.pref.osaka.lg.jp/o090090/kaigoshien/ninnshishou-gyakutai/koreisyagyakutai.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "高齢者虐待の防止(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/boushi/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "高齢者虐待の防止/身体拘束等の適正化の推進(社会保障審議会介護給付費分科会資料・厚生労働省)",
      "url": "https://www.mhlw.go.jp/content/12300000/001171214.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -3859,27 +3869,27 @@ window.SEIDO_DATA = {
     {
      "title": "地域支援事業の実施について(平成18年6月9日老発第0609001号・最終改正 令和7年7月17日老発0717第5号)(厚生労働省)",
      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tb6317&dataType=1&pageNo=1",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "高齢者在宅介護用品の支給(広島市)",
      "url": "https://www.city.hiroshima.lg.jp/living/fukushi-kaigo/1014902/1025759/1025760/1015439.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "家族介護慰労金支給事業(松阪市)",
      "url": "https://www.city.matsusaka.mie.jp/site/koureisya-wel/irokin.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "家族介護慰労金(守口市)",
      "url": "https://www.city.moriguchi.osaka.jp/kakukanoannai/kenkofukushibu/koreikaigoka/koureikaigo/kaigohoken/17478.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "寝たきりの者のおむつ代(国税庁)",
      "url": "https://www.nta.go.jp/law/shitsugi/shotoku/05/54.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -3922,12 +3932,12 @@ window.SEIDO_DATA = {
     {
      "title": "児童手当制度のご案内(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "もっと子育て応援!児童手当(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/kokoseido/jidouteate/mottoouen",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -3969,17 +3979,17 @@ window.SEIDO_DATA = {
     {
      "title": "児童扶養手当について(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/hitori-oya/fuyou-teate",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "児童扶養手当の手当額が改定されます(令和8年4月分〜)(佐賀県)",
      "url": "https://www.pref.saga.lg.jp/kiji003829/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "児童扶養手当(堺市)",
      "url": "https://www.city.sakai.lg.jp/kosodate/hughug/hitorioya/boshifushi/jidofuyoteate.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -4025,12 +4035,12 @@ window.SEIDO_DATA = {
     {
      "title": "ひとり親家庭等医療費助成制度(マル親)(東京都福祉局)",
      "url": "https://www.fukushi.metro.tokyo.lg.jp/seikatsu/josei/maruoya",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "ひとり親家庭等医療費助成(マル親)(江東区)",
      "url": "https://www.city.koto.lg.jp/281011/kodomo/kosodate/teate/6030.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -4071,12 +4081,12 @@ window.SEIDO_DATA = {
     {
      "title": "支援施策について(ひとり親家庭のためのポータルサイト・こども家庭庁)",
      "url": "https://support-hitorioya.cfa.go.jp/support/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "母子福祉資金・父子福祉資金の貸付け(東京都福祉局)",
      "url": "https://www.fukushi.metro.tokyo.lg.jp/kodomo/hitorioya_shien/keizai/boshi",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -4114,7 +4124,7 @@ window.SEIDO_DATA = {
     {
      "title": "就学援助制度について(就学援助ポータルサイト)(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/career/05010502/017.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -4156,12 +4166,12 @@ window.SEIDO_DATA = {
     {
      "title": "高等職業訓練促進給付金のご案内(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/hitori-oya/syokugyou-kunren",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "高等職業訓練促進給付金等事業(広島市)",
      "url": "https://www.city.hiroshima.lg.jp/living/kosodate/1021257/1023772.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -4201,7 +4211,7 @@ window.SEIDO_DATA = {
     {
      "title": "母子家庭自立支援給付金及び父子家庭自立支援給付金事業について(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/hitori-oya/jiritsu-shien-kyuufukin",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -4222,7 +4232,7 @@ window.SEIDO_DATA = {
     "(相談時)収入や子の状況がわかる資料があると相談しやすいとされる"
    ],
    "steps": [
-    "まず法テラスのサポートダイヤル(平日9時〜21時・土曜9時〜17時)や市区町村のひとり親相談窓口に相談する",
+    "まず法テラスのサポートダイヤル(平日9時〜21時・土曜9時〜17時、祝日・年末年始を除く)や市区町村のひとり親相談窓口に相談する",
     "養育費の取決めがない場合は、当事者間の協議や家庭裁判所の調停・審判で取決めを目指す",
     "取決めが難しい間は、法定養育費(子1人につき月額20,000円)の請求を検討する",
     "支払いが滞った場合は、先取特権や強制執行などの手段について専門窓口に相談する"
@@ -4238,21 +4248,21 @@ window.SEIDO_DATA = {
     {
      "title": "民法等の一部を改正する法律(父母の離婚後等の子の養育に関する見直し)について〔令和8年4月1日施行〕(法務省)",
      "url": "https://www.moj.go.jp/MINJI/minji07_00357.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "法務大臣閣議後記者会見の概要(令和7年11月28日・法定養育費と先取特権の額を説明)(法務省)",
      "url": "https://www.moj.go.jp/hisho/kouhou/hisho08_00673.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "法テラス(日本司法支援センター)",
      "url": "https://www.houterasu.or.jp/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
-   "phoneNote": "法テラス・サポートダイヤル 平日9〜21時・土曜9〜17時"
+   "phoneNote": "法テラス・サポートダイヤル 平日9〜21時・土曜9〜17時(祝日・年末年始を除く)"
   },
   {
    "id": "kodomo-iryohi-josei",
@@ -4288,12 +4298,12 @@ window.SEIDO_DATA = {
     {
      "title": "令和7年度「こどもに係る医療費の助成についての調査」(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/boshihoken/kodomoiryouhityousa-r7",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "令和7年度「こどもに係る医療費の助成についての調査」について(こども家庭庁)",
      "url": "https://www.cfa.go.jp/press/2a8699a3-eb02-4f7a-b838-1561a0004476",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -4325,19 +4335,20 @@ window.SEIDO_DATA = {
    "notes": [
     "給付の申請は保健師・助産師等との面談と一体的に案内される(面談が申請の要件かどうかの運用は市区町村により異なる)",
     "2回目の届出・申請の時期や方法(訪問時の案内・電子申請等)は市区町村により異なる",
-    "流産・死産の場合の取扱いなど詳細は市区町村の窓口での確認が必要"
+    "流産・死産の場合の取扱いなど詳細は市区町村の窓口での確認が必要",
+    "2026年12月19日から、マイナポータルの電子申請は不正アクセスへの対応で止まっている(12月23日時点。再開の時期は未定)。止まっている間は、市区町村の窓口で手続きできるかを確認する。市区町村が独自に用意している電子申請は、市区町村の案内で確認する"
    ],
    "recent": "令和7年(2025年)4月1日に、予算事業だった「出産・子育て応援給付金(出産・子育て応援交付金事業)」から、子ども・子育て支援法等の改正に基づく恒久的な制度「妊婦のための支援給付」に移行した",
    "sources": [
     {
      "title": "妊産婦への伴走型相談支援と経済的支援の一体的実施(妊婦等包括相談支援事業・妊婦のための支援給付)(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/shussan-kosodate",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "妊婦のための支援給付金(豊島区)",
      "url": "https://www.city.toshima.lg.jp/219/kosodate/ninshin/shussanmade/2503251025.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -4379,17 +4390,17 @@ window.SEIDO_DATA = {
     {
      "title": "出産育児一時金等について(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/shussan/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "出産育児一時金(全国健康保険協会)",
      "url": "https://www.kyoukaikenpo.or.jp/benefit/childbirth/002/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "子どもが生まれたとき(出産育児一時金)(全国健康保険協会・よくあるご質問)",
      "url": "https://www.kyoukaikenpo.or.jp/faq/benefit/006/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -4436,7 +4447,7 @@ window.SEIDO_DATA = {
     {
      "title": "出産手当金(全国健康保険協会)",
      "url": "https://www.kyoukaikenpo.or.jp/benefit/childbirth/001/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -4455,7 +4466,7 @@ window.SEIDO_DATA = {
    "target": "雇用保険の被保険者で、原則1歳未満の子を養育するために育児休業を取得した人。育児休業を開始した日前2年間に、賃金の支払の基礎となった日数が11日以上(ない場合は就業した時間数が80時間以上)ある月が12か月以上あることなどの要件がある。子の出生後8週間の期間内に産後パパ育休(出生時育児休業)を取得した場合は出生時育児休業給付金の対象になる場合がある",
    "benefit": "育児休業給付金は、休業開始時賃金日額×支給日数×67%(育児休業の開始から181日目以降は50%)。出生時育児休業給付金は、休業開始時賃金日額×支給日数(28日が上限)×67%。いずれも支給額には上限が定められており、毎年8月1日に改定される。1支給単位期間(育児休業を開始した日から起算した1か月ごとの期間)中の就業日数が10日(10日を超える場合は就業した時間数が80時間)以下であることが条件",
    "window": "勤務先を経由して、事業所の所在地を管轄するハローワーク(公共職業安定所)。本人が希望する場合は本人が手続することもできる",
-   "phone": "0570-200-406",
+   "phone": "0570-783-744",
    "documents": [
     "育児休業給付受給資格確認票・(初回)育児休業給付金支給申請書",
     "雇用保険被保険者休業開始時賃金月額証明書(勤務先が作成)",
@@ -4476,27 +4487,27 @@ window.SEIDO_DATA = {
     "雇用保険の被保険者であることが前提のため、雇用保険に加入していない働き方の場合は対象外とされている",
     "申請は勤務先を経由することが原則のため、休業前に勤務先の担当者と手続の流れを確認しておくことが案内されている"
    ],
-   "recent": "令和7年(2025年)4月1日から、保育所等に入所できなかったことによる育児休業給付の延長には、その申込みが速やかな職場復帰のために行われたものであることの確認が必要になった。同日に出生後休業支援給付金と育児時短就業給付金が創設された。令和8年(2026年)8月1日からは、出生時育児休業給付金の申請時に申告する賃金の取扱いなど申請手続が見直されている",
+   "recent": "令和7年(2025年)4月1日から、保育所等に入所できなかったことによる育児休業給付の延長には、その申込みが速やかな職場復帰のために行われたものであることの確認が必要になった。同日に出生後休業支援給付金と育児時短就業給付金が創設された。令和8年(2026年)8月1日からは、出生時育児休業給付金の申請時に申告する賃金の取扱いなど申請手続が見直されている。育児休業等給付コールセンターは令和8年(2026年)11月30日で終了し、12月1日から電話の問い合わせ先が雇用保険コールセンター(0570-783-744・平日8時30分〜17時15分、土日祝日と12月29日〜1月3日を除く)に変わった",
    "sources": [
     {
      "title": "育児休業等給付について(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000135090_00001.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "Q&A〜育児休業等給付〜(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000158500.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "令和8年8月1日から育児休業給付の申請手続きを見直します(東京労働局)",
      "url": "https://jsite.mhlw.go.jp/tokyo-roudoukyoku/newpage_01714.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "育児休業等給付金について(福岡労働局)",
      "url": "https://jsite.mhlw.go.jp/fukuoka-roudoukyoku/hourei_seido_tetsuzuki/koyou_hoken/hourei_seido/ikujifukuoka_02900.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -4504,7 +4515,8 @@ window.SEIDO_DATA = {
     "育休",
     "育児休業",
     "parental leave"
-   ]
+   ],
+   "phoneNote": "雇用保険コールセンター 平日8:30〜17:15(祝日・12/29〜1/3を除く)"
   },
   {
    "id": "shusseigo-kyugyo-shien-kyufukin",
@@ -4517,7 +4529,7 @@ window.SEIDO_DATA = {
    "target": "雇用保険の被保険者で、子の出生直後の一定期間内(父は子の出生後8週間以内、母は産後休業後8週間以内)に14日以上の育児休業を取得し、原則として配偶者も同じ期間に14日以上の育児休業を取得した人。ひとり親家庭の場合や配偶者が就業していない場合など一定の要件に該当するときは、本人だけの取得でも対象になる場合がある",
    "benefit": "最大28日間、休業開始前の賃金の13%が育児休業給付金または出生時育児休業給付金に上乗せして支給される。育児休業給付とあわせた給付率は80%となり、手取りの10割相当になるとされている(令和7年4月1日開始)",
    "window": "勤務先を経由して、事業所の所在地を管轄するハローワーク(公共職業安定所)",
-   "phone": "0570-200-406",
+   "phone": "0570-783-744",
    "documents": [
     "出生後休業支援給付金の支給申請書(育児休業給付金等の申請書と一体の様式)",
     "配偶者の育児休業の取得を確認できる書類",
@@ -4536,24 +4548,25 @@ window.SEIDO_DATA = {
     "支給日数は最大28日で、対象になる期間や日数の数え方は個別の事情により異なる",
     "要件が細かいため、勤務先やハローワークへの事前確認が案内されている"
    ],
-   "recent": "令和7年(2025年)4月1日に新設された給付金。同日、2歳未満の子を養育するために所定労働時間を短縮して働く場合の育児時短就業給付金も創設された",
+   "recent": "令和7年(2025年)4月1日に新設された給付金。同日、2歳未満の子を養育するために所定労働時間を短縮して働く場合の育児時短就業給付金も創設された。育児休業等給付コールセンターは令和8年(2026年)11月30日で終了し、12月1日から電話の問い合わせ先が雇用保険コールセンター(0570-783-744・平日8時30分〜17時15分、土日祝日と12月29日〜1月3日を除く)に変わった",
    "sources": [
     {
      "title": "出生後休業支援給付の簡易診断(要件確認)(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/syussyougo_kanishindan_00001.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "育児休業等給付について(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000135090_00001.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
    "keywords": [
     "育休",
     "産後パパ育休"
-   ]
+   ],
+   "phoneNote": "雇用保険コールセンター 平日8:30〜17:15(祝日・12/29〜1/3を除く)"
   },
   {
    "id": "yoji-kyoiku-hoiku-mushoka",
@@ -4591,17 +4604,17 @@ window.SEIDO_DATA = {
     {
      "title": "幼児教育・保育の無償化(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/kokoseido/mushouka",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "幼児教育・保育の無償化概要(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/kokoseido/mushouka/gaiyou",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "幼児教育・保育の無償化について(日本語)(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/kokoseido/mushouka/about/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -4640,24 +4653,25 @@ window.SEIDO_DATA = {
     "対象の要件・利用できる日数・利用料・減額の有無は市区町村により異なる",
     "申込みから利用まで日数がかかる場合があり、施設の予約が埋まっていることもある",
     "医療行為が必要な状態の場合は対象外となり、医療機関の受診が案内される場合がある",
-    "里帰り出産などで住所地以外での利用を希望する場合は、住んでいる市区町村への確認が必要"
+    "里帰り出産などで住所地以外での利用を希望する場合は、住んでいる市区町村への確認が必要",
+    "2026年12月19日から、マイナポータルの電子申請は不正アクセスへの対応で止まっている(12月23日時点。再開の時期は未定)。止まっている間は、市区町村の窓口で手続きできるかを確認する。市区町村が独自に用意している電子申請は、市区町村の案内で確認する"
    ],
    "recent": "産前・産後サポート事業ガイドライン及び産後ケア事業ガイドラインが令和8年(2026年)3月に改定された",
    "sources": [
     {
      "title": "母子保健・不妊症・不育症など(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/boshihoken",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "産後ケア事業を利用したい方(健やか親子21・こども家庭庁)",
      "url": "https://sukoyaka21.cfa.go.jp/sango-care/guide_01/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "産後ケア事業(宿泊・通所)(神戸市)",
      "url": "https://www.city.kobe.lg.jp/a86732/kosodate/maternity/consult/sangokea.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -4696,12 +4710,12 @@ window.SEIDO_DATA = {
     {
      "title": "配偶者からの暴力被害者支援情報(内閣府男女共同参画局)",
      "url": "https://www.gender.go.jp/policy/no_violence/e-vaw/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "政府・地方公共団体が関与する犯罪被害者等に関する相談先一覧(令和6年版犯罪被害者白書・警察庁)",
      "url": "https://www.npa.go.jp/hanzaihigai/whitepaper/2024/zenbun/part3_siryo/siryo-9.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -4735,17 +4749,17 @@ window.SEIDO_DATA = {
     {
      "title": "相談機関一覧(DV相談＋・内閣府男女共同参画局)",
      "url": "https://www.gender.go.jp/policy/no_violence/e-vaw/soudankikan.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "DV相談プラス(内閣府)",
      "url": "https://soudanplus.jp/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "政府・地方公共団体が関与する犯罪被害者等に関する相談先一覧(令和6年版犯罪被害者白書・警察庁)",
      "url": "https://www.npa.go.jp/hanzaihigai/whitepaper/2024/zenbun/part3_siryo/siryo-9.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -4781,7 +4795,7 @@ window.SEIDO_DATA = {
     {
      "title": "配偶者暴力相談支援センターとは(内閣府男女共同参画局)",
      "url": "https://www.gender.go.jp/policy/no_violence/e-vaw/soudankikan/01.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -4821,17 +4835,17 @@ window.SEIDO_DATA = {
     {
      "title": "保護命令(内閣府男女共同参画局)",
      "url": "https://www.gender.go.jp/policy/no_violence/e-vaw/law/12.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "配偶者暴力防止法に関するQ&A(内閣府男女共同参画局)",
      "url": "https://www.gender.go.jp/policy/no_violence/e-vaw/law/29.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "配偶者暴力防止法の令和5年一部改正法情報(内閣府男女共同参画局)",
      "url": "https://www.gender.go.jp/policy/no_violence/e-vaw/law/32.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -4865,12 +4879,12 @@ window.SEIDO_DATA = {
     {
      "title": "困難な問題を抱える女性の相談窓口(女性相談支援センター)(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/newpage_40452.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "困難な問題を抱える女性への支援に関する法律(厚生労働省法令等データベース)",
      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab8736&dataType=0&pageNo=1",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -4906,12 +4920,12 @@ window.SEIDO_DATA = {
     {
      "title": "児童相談所虐待対応ダイヤル「189」について(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/jidougyakutai/gyakutai-taiou-dial",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "親子のための相談LINE(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/jidougyakutai/oyako-line",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -4926,7 +4940,7 @@ window.SEIDO_DATA = {
     "kaigo"
    ],
    "target": "家族の介護その他の日常生活上の世話を過度に行っていると認められる子ども・若者(学業や友人関係に影響が出ている場合など)。本人のほか周囲の大人も相談できる",
-   "benefit": "児童相談所相談専用ダイヤル0120-189-783(通話無料)でこどもの福祉に関する相談ができるほか、24時間子供SOSダイヤル0120-0-78310(24時間・年中無休・無料)、こどもの人権110番0120-007-110(平日8:30〜17:15)でも悩みを相談できる。自治体によってはヤングケアラー専用の相談窓口やコーディネーターによる支援があり、こども家庭庁のヤングケアラー特設サイトで地域の窓口を検索できる",
+   "benefit": "児童相談所相談専用ダイヤル0120-189-783(通話無料)でこどもの福祉に関する相談ができるほか、24時間子供SOSダイヤル0120-0-78310(24時間・年中無休・無料)、こどもの人権110番0120-007-110(平日8:30〜17:15、祝日・年末年始を除く)でも悩みを相談できる。自治体によってはヤングケアラー専用の相談窓口やコーディネーターによる支援があり、こども家庭庁のヤングケアラー特設サイトで地域の窓口を検索できる",
    "window": "児童相談所・市区町村のこども家庭相談窓口(自治体のヤングケアラー相談窓口の有無は市区町村により異なる)",
    "phone": "0120-189-783",
    "documents": [
@@ -4946,12 +4960,12 @@ window.SEIDO_DATA = {
     {
      "title": "ヤングケアラーについて(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/young-carer",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "関連サービスの相談窓口(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/young-carer/soudan-madoguchi",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -4986,7 +5000,7 @@ window.SEIDO_DATA = {
     {
      "title": "ひきこもり支援推進事業(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/hikikomori/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -5017,14 +5031,14 @@ window.SEIDO_DATA = {
    "notes": [
     "回線が混み合ってつながりにくい時間帯がある",
     "こころの健康相談統一ダイヤルの受付時間は都道府県により異なる",
-    "よりそいホットラインは福島県専用番号(0120-279-226)がある"
+    "よりそいホットラインは福島県専用番号(0120-279-226)がある。IP電話などからは050-3655-0279(24時間)"
    ],
    "recent": "",
    "sources": [
     {
      "title": "まもろうよ こころ(厚生労働省)",
      "url": "https://www.mhlw.go.jp/mamorouyokokoro/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -5040,7 +5054,7 @@ window.SEIDO_DATA = {
     "seikatsu"
    ],
    "target": "民事法律扶助は、収入と資産が一定基準以下で法的トラブルを抱えている人。DV等被害者法律相談援助は、DV・ストーカー・児童虐待を現に受けている疑いがあると認められる人(資力を問わず利用できる)",
-   "benefit": "民事法律扶助では、資力基準以下の場合に弁護士・司法書士による無料法律相談(法律相談援助)を受けられ、裁判等が必要な場合は弁護士費用等の立替え(代理援助・書類作成援助)を利用できる場合がある。DV等被害者法律相談援助では、被害の防止に必要な法律相談を資力にかかわらず受けられ、自由に使える現金・預貯金の合計が300万円以下なら無料、300万円を超える場合は5,500円(税込)の負担で利用できる(2026-08-31時点の公式案内)。総合案内は法テラス・サポートダイヤル0570-078374(平日9時〜21時・土曜9時〜17時)、犯罪被害者支援ダイヤルは0120-079714(同時間帯)",
+   "benefit": "民事法律扶助では、資力基準以下の場合に弁護士・司法書士による無料法律相談(法律相談援助)を受けられ、裁判等が必要な場合は弁護士費用等の立替え(代理援助・書類作成援助)を利用できる場合がある。DV等被害者法律相談援助では、被害の防止に必要な法律相談を資力にかかわらず受けられ、自由に使える現金・預貯金の合計が300万円以下なら無料、300万円を超える場合は5,500円(税込)の負担で利用できる(2026-08-31時点の公式案内)。総合案内は法テラス・サポートダイヤル0570-078374(平日9時〜21時・土曜9時〜17時、祝日・年末年始を除く)、犯罪被害者支援ダイヤルは0120-079714(同時間帯)",
    "window": "法テラス(日本司法支援センター)の各地方事務所・サポートダイヤル",
    "phone": "0570-078374",
    "documents": [
@@ -5064,26 +5078,26 @@ window.SEIDO_DATA = {
     {
      "title": "法テラス(トップページ・サポートダイヤル案内)",
      "url": "https://www.houterasu.or.jp/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "民事法律扶助業務(法テラス)",
      "url": "https://www.houterasu.or.jp/site/bengoshitou-fujo/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "DV等被害者法律相談援助の概要とイメージ(法テラス)",
      "url": "https://www.houterasu.or.jp/site/bengoshitou-higaishashien/higaishashien-dv-gaiyo.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "DV等被害者法律相談援助業務とは(法テラス よくあるQ&A)",
      "url": "https://www.houterasu.or.jp/site/jichitaifukushi-faq/faq-017.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
-   "phoneNote": "法テラス・サポートダイヤル 平日9〜21時・土曜9〜17時"
+   "phoneNote": "法テラス・サポートダイヤル 平日9〜21時・土曜9〜17時(祝日・年末年始を除く)"
   },
   {
    "id": "seiboryoku-onestop-center",
@@ -5093,7 +5107,7 @@ window.SEIDO_DATA = {
     "kiki"
    ],
    "target": "性犯罪・性暴力の被害にあった人(被害からの経過時間や性別を問わず相談できる。家族等周囲の人の相談に応じるセンターもある)",
-   "benefit": "#8891(はやく ワンストップ)に電話すると最寄りのワンストップ支援センターにつながる。携帯電話・NTTアナログ固定電話からは通話料無料(NTTひかり電話からは0120-8891-77)。産婦人科医療、カウンセリング等の心理的支援、捜査関連の支援、法律相談などを可能な限り一か所で受けられるよう、専門機関と連携して支援する。全都道府県に設置されている",
+   "benefit": "#8891(はやく ワンストップ)に電話すると最寄りのワンストップ支援センターにつながる。携帯電話・NTTアナログ固定電話からは通話料無料(NTTひかり電話からは0120-8891-77。ただし宮城県内は0120-556-460、埼玉県内は0120-31-8341、高知県内は0120-835-350。一部のIP電話などからはつながらない)。産婦人科医療、カウンセリング等の心理的支援、捜査関連の支援、法律相談などを可能な限り一か所で受けられるよう、専門機関と連携して支援する。全都道府県に設置されている",
    "window": "性犯罪・性暴力被害者のためのワンストップ支援センター(各都道府県)",
    "phone": "#8891",
    "documents": [
@@ -5116,7 +5130,7 @@ window.SEIDO_DATA = {
     {
      "title": "性犯罪・性暴力被害者のためのワンストップ支援センター(内閣府男女共同参画局)",
      "url": "https://www.gender.go.jp/policy/no_violence/seibouryoku/consult.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -5152,17 +5166,17 @@ window.SEIDO_DATA = {
     {
      "title": "相談専用ダイヤルで(警察庁 SOS47)",
      "url": "https://www.npa.go.jp/bureau/safetylife/sos47/manga/dial/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "政府・地方公共団体が関与する犯罪被害者等に関する相談先一覧(令和6年版犯罪被害者白書・警察庁)",
      "url": "https://www.npa.go.jp/hanzaihigai/whitepaper/2024/zenbun/part3_siryo/siryo-9.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "ご意見、各種相談・情報提供等(警察庁)",
      "url": "https://www.npa.go.jp/goiken_index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -5200,17 +5214,17 @@ window.SEIDO_DATA = {
     {
      "title": "犯罪被害給付制度(警察庁 犯罪被害者等施策ホームページ)",
      "url": "https://www.npa.go.jp/higaisya/kyuhu/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "犯罪被害者等給付金支給裁定の申請(警察庁)",
      "url": "https://www.npa.go.jp/policies/application/form/09/02.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "給付金の支給に係る制度の充実等(令和6年版犯罪被害者白書・警察庁)",
      "url": "https://www.npa.go.jp/hanzaihigai/whitepaper/2024/zenbun/part2_chapter1/s2_1_2.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -5249,17 +5263,17 @@ window.SEIDO_DATA = {
     {
      "title": "ストーカー規制法が改正されました!(警察庁)",
      "url": "https://www.npa.go.jp/bureau/safetylife/stalker/kaisei/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "ストーカー・DV等対策(警察庁)",
      "url": "https://www.npa.go.jp/bureau/safetylife/stalker/stalker.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "ストーカー行為等の規制等に関する法律(内閣府男女共同参画局)",
      "url": "https://www.gender.go.jp/policy/no_violence/e-vaw/law/06.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -5278,7 +5292,7 @@ window.SEIDO_DATA = {
     "shogai"
    ],
    "target": "こころの健康や精神科医療について相談したい人、アルコール・薬物・ギャンブル等の依存症に悩む本人とその家族、思春期・青年期の問題や認知症について相談したい人",
-   "benefit": "精神保健福祉センターは各都道府県・政令指定都市に1か所ずつ設置されている。こころの健康についての相談、精神科医療についての相談、社会復帰についての相談、アルコール・薬物・ギャンブル等の依存症とその家族の相談、ひきこもりなど思春期・青年期の問題の相談、認知症高齢者の相談などに、電話や面接で応じている。医療の必要性の判断や医療機関の紹介を受けられる場合もあり、センターによってはデイケアや家族会の運営などの事業を行っている。全国共通のこころの健康相談統一ダイヤル0570-064-556に電話すると、電話をかけた所在地の公的な相談機関につながる。依存症については都道府県・指定都市が依存症相談員を配置した依存症相談拠点の整備を進めており、依存症対策全国センターのサイトで相談拠点や専門医療機関を探すことができる",
+   "benefit": "精神保健福祉センターは各都道府県・政令指定都市に1か所ずつ(東京都は3か所)設置されている。こころの健康についての相談、精神科医療についての相談、社会復帰についての相談、アルコール・薬物・ギャンブル等の依存症とその家族の相談、ひきこもりなど思春期・青年期の問題の相談、認知症高齢者の相談などに、電話や面接で応じている。医療の必要性の判断や医療機関の紹介を受けられる場合もあり、センターによってはデイケアや家族会の運営などの事業を行っている。全国共通のこころの健康相談統一ダイヤル0570-064-556に電話すると、電話をかけた所在地の公的な相談機関につながる。依存症については都道府県・指定都市が依存症相談員を配置した依存症相談拠点の整備を進めており、依存症対策全国センターのサイトで相談拠点や専門医療機関を探すことができる",
    "window": "精神保健福祉センター(都道府県・政令指定都市)。身近な窓口としては保健所・保健センターでも相談できる",
    "phone": "0570-064-556",
    "documents": [
@@ -5300,22 +5314,22 @@ window.SEIDO_DATA = {
     {
      "title": "依存症対策(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000070789.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "身近にある地域の相談窓口(厚生労働省 こころもメンテしよう)",
      "url": "https://www.mhlw.go.jp/kokoro/youth/consultation/window/window_01.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "こころの健康相談統一ダイヤル(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/seikatsuhogo/jisatsu/kokoro_dial.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "令和4年精神保健及び精神障害者福祉に関する法律の一部改正について(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/kaisei_seisin/index_00003.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -5350,19 +5364,19 @@ window.SEIDO_DATA = {
    ],
    "notes": [
     "相談機関は都道府県・指定都市の教育委員会が運営しており、対応する相談員は地域により異なる",
-    "法務省のこどもの人権110番(0120-007-110・通話料無料・平日午前8時30分から午後5時15分まで)でも、いじめや家の人からいやなことをされるなどの相談を受け付けている"
+    "法務省のこどもの人権110番(0120-007-110・通話料無料・平日午前8時30分から午後5時15分まで、祝日・年末年始を除く)でも、いじめや家の人からいやなことをされるなどの相談を受け付けている"
    ],
    "recent": "",
    "sources": [
     {
      "title": "「24時間子供SOSダイヤル」について(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1306988.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "子供のSOSの相談窓口(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/06112210.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -5380,7 +5394,7 @@ window.SEIDO_DATA = {
     "kiki"
    ],
    "target": "差別、虐待、ハラスメント、暴力、いじめ、インターネット上の誹謗中傷など、人権に関する問題で困っている人。周囲で困っている人について相談したい人も利用できる",
-   "benefit": "みんなの人権110番(0570-003-110、平日午前8時30分から午後5時15分まで)に電話すると、法務局の職員または人権擁護委員が相談に応じる。相談は無料で、相談内容や個人情報などの秘密は厳守される。子どもに関する相談はこどもの人権110番(0120-007-110、通話料無料、平日午前8時30分から午後5時15分まで)で受け付けており、学校でのいじめや家の人からいやなことをされるなどの悩みを、子ども本人も大人も相談できる。外国語での相談は外国語人権相談ダイヤル(0570-090-911)が用意されている。電話のほか、インターネット人権相談受付窓口、LINEじんけん相談、こどもの人権SOSミニレター(手紙)、面接相談も利用できる",
+   "benefit": "みんなの人権110番(0570-003-110、平日午前8時30分から午後5時15分まで、祝日・年末年始を除く)に電話すると、法務局の職員または人権擁護委員が相談に応じる。相談は無料で、相談内容や個人情報などの秘密は厳守される。子どもに関する相談はこどもの人権110番(0120-007-110、通話料無料、平日午前8時30分から午後5時15分まで、祝日・年末年始を除く)で受け付けており、学校でのいじめや家の人からいやなことをされるなどの悩みを、子ども本人も大人も相談できる。外国語での相談は外国語人権相談ダイヤル(0570-090-911)が用意されている。電話のほか、インターネット人権相談受付窓口、LINEじんけん相談、こどもの人権SOSミニレター(手紙)、面接相談も利用できる",
    "window": "法務局・地方法務局(全国共通ダイヤル)",
    "phone": "0570-003-110",
    "documents": [
@@ -5395,7 +5409,7 @@ window.SEIDO_DATA = {
    "notes": [
     "みんなの人権110番と外国語人権相談ダイヤルはナビダイヤルのため通話料は相談者の負担となる",
     "こどもの人権110番は通話料無料だが、一部のIP電話からはつながらない",
-    "受付は平日の午前8時30分から午後5時15分までで、夜間・休日に急いで相談したい場合は他の24時間対応の窓口を利用する",
+    "受付は平日の午前8時30分から午後5時15分まで(祝日・年末年始を除く)で、夜間・休日・年末年始に急いで相談したい場合は他の24時間対応の窓口を利用する",
     "身の安全を守る必要が急にあるときは110番に通報する"
    ],
    "recent": "女性の人権ホットライン(0570-070-810)は令和7年(2025年)10月1日にみんなの人権110番へ統合された。女性の人権に関する相談は0570-003-110に電話し、音声ガイダンスで「1」を選ぶとつながる",
@@ -5403,22 +5417,22 @@ window.SEIDO_DATA = {
     {
      "title": "人権相談(法務省)",
      "url": "https://www.moj.go.jp/JINKEN/jinken20.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "人権相談の窓口一覧(法務省)",
      "url": "https://www.moj.go.jp/JINKEN/index_soudan.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "こどもの人権110番(法務省)",
      "url": "https://www.moj.go.jp/JINKEN/jinken112.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "女性の人権に関する相談について(法務省)",
      "url": "https://www.moj.go.jp/JINKEN/jinken108.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -5427,7 +5441,7 @@ window.SEIDO_DATA = {
     "人権",
     "いじめ"
    ],
-   "phoneNote": "平日8:30〜17:15・通話料は相談者負担"
+   "phoneNote": "平日8:30〜17:15(祝日・年末年始を除く)・通話料は相談者負担"
   },
   {
    "id": "shohisha-hotline-188",
@@ -5455,7 +5469,7 @@ window.SEIDO_DATA = {
     "相談できる曜日・時間帯は窓口により異なる。土日祝日に身近な窓口が開いていない場合などは国民生活センターが相談を補い、年末年始(12月29日〜1月3日)などを除いて原則毎日利用できる",
     "相談は無料だが、窓口につながった時点から通話料がかかる。携帯電話の通話料定額サービスの対象外で、料金はつながる前に音声で案内される",
     "一部のIP電話・プリペイド式携帯電話・電話リレーサービスからは188が使えないため、住んでいる地域の窓口に直接かける(最寄りの消費生活センターは国民生活センターのサイトで検索できる)",
-    "窓口が話し中でつながらないときは、国民生活センターのバックアップ相談(03-3446-0999・平日10時〜16時)も利用できる。バックアップ相談は、電話リレーサービスの手話リンクを使って手話でも相談できる",
+    "窓口が話し中でつながらないときは、国民生活センターのバックアップ相談(03-3446-0999・平日10時〜16時、年末年始を除く)も利用できる。バックアップ相談は、電話リレーサービスの手話リンクを使って手話でも相談できる",
     "国民生活センターのバックアップ相談の案内では、相談を受け付ける際に氏名・住所(市区町村まで)・電話番号・性別・年齢・職業などを聞くとされ、原則として本人から電話するよう案内されている",
     "生命・身体に重大な危害を受けた場合やその危機が迫っている場合は、まず警察(110番)・消防(119番)に連絡する"
    ],
@@ -5464,22 +5478,22 @@ window.SEIDO_DATA = {
     {
      "title": "消費者ホットライン(消費者庁)",
      "url": "https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "消費者ホットライン188番のご案内(チラシ・消費者庁)",
      "url": "https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/assets/local_cooperation_cms202_20260401_01.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "全国の消費生活センター等(国民生活センター)",
      "url": "https://www.kokusen.go.jp/map/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "相談時のポイント(国民生活センターのバックアップ相談)",
      "url": "https://www.kokusen.go.jp/soudan/data/point.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -5502,7 +5516,7 @@ window.SEIDO_DATA = {
    ],
    "target": "前年所得が一定額以下、または失業・災害などの理由で国民年金保険料の納付が難しい20歳以上60歳未満の第1号被保険者。免除は本人・世帯主・配偶者のそれぞれの前年所得が基準以下であることが要件で、納付猶予は20歳以上50歳未満の人が対象で本人・配偶者の前年所得で判定される。学生は学生納付特例の対象となる。",
    "benefit": "申請により保険料の全額・4分の3・半額・4分の1が免除される場合がある。全額免除・納付猶予の所得のめやすは前年所得が「(扶養親族等の数+1)×35万円+32万円」以下。一部免除のめやすは「88万円(4分の3免除)・128万円(半額免除)・168万円(4分の1免除)+扶養親族等控除額+社会保険料控除額等」以下。全額免除が承認された期間は、老齢基礎年金に保険料を全額納めた場合の2分の1が反映される。承認から10年以内であれば追納して年金額を増やせる。",
-   "window": "市区町村の国民年金担当窓口または年金事務所(郵送・マイナポータルの電子申請も可)",
+   "window": "市区町村の国民年金担当窓口または年金事務所(郵送も可。マイナポータルの電子申請は2026年12月23日時点で停止中)",
    "phone": "0570-003-004",
    "documents": [
     "基礎年金番号通知書またはマイナンバーカードなど基礎年金番号・マイナンバーがわかるもの",
@@ -5510,7 +5524,7 @@ window.SEIDO_DATA = {
    ],
    "steps": [
     "免除・納付猶予の所得基準にあてはまりそうか確認する(市区町村や年金事務所に相談できる)",
-    "申請書を窓口やホームページで入手する(マイナポータルからの電子申請も選べる)",
+    "申請書を窓口やホームページで入手する(マイナポータルからの電子申請は2026年12月23日時点で停止中)",
     "基礎年金番号がわかるものと、失業の場合は離職票などの書類を用意する",
     "市区町村の国民年金担当窓口または年金事務所に提出する",
     "審査結果の通知を確認する。承認されると対象期間の納付が免除・猶予される",
@@ -5522,27 +5536,32 @@ window.SEIDO_DATA = {
     "障害基礎年金など2級以上の障害年金を受けている間や生活保護の生活扶助を受けている間は、届出により法定免除の対象になる",
     "追納は免除・納付猶予の承認を受けた期間の翌年度から起算して3年度目以降になると加算額が上乗せされる"
    ],
-   "recent": "令和8年(2026年)10月から、1歳になるまでの子を養育する第1号被保険者(実父母・養父母)の保険料を免除する「育児免除」が始まった(所得要件なし・届出が必要・保険料を納付したものとして年金額に反映)。",
+   "recent": "令和8年(2026年)10月から、1歳になるまでの子を養育する第1号被保険者(実父母・養父母)の保険料を免除する「育児免除」が始まった(所得要件なし・届出が必要・保険料を納付したものとして年金額に反映)。2026年12月19日から、マイナポータルの電子申請は不正アクセスへの対応で止まっている(12月23日時点。再開の時期は未定)。止まっている間は、窓口か郵送で手続きする。",
    "sources": [
     {
      "title": "国民年金保険料の免除制度・納付猶予制度(日本年金機構)",
      "url": "https://www.nenkin.go.jp/service/kokunen/menjo/20150428.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "ねんきん加入者ダイヤル(日本年金機構)",
      "url": "https://www.nenkin.go.jp/section/tel/toiawase_kanyusha.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "国民年金保険料の追納制度(日本年金機構)",
      "url": "https://www.nenkin.go.jp/service/kokunen/menjo/20150331.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "令和8年10月から国民年金保険料の育児免除制度が始まります(日本年金機構)",
      "url": "https://www.nenkin.go.jp/tokusetsu/ikujimenjo.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
+    },
+    {
+     "title": "マイナポータルのメンテナンスに伴う電子申請の停止のお知らせ(日本年金機構・2026年12月21日更新)",
+     "url": "https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202612/1221.html",
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -5559,7 +5578,7 @@ window.SEIDO_DATA = {
    ],
    "target": "大学・大学院・短期大学・高等学校・高等専門学校・特別支援学校・専修学校・各種学校など(夜間・定時制・通信課程を含む)に在学する20歳以上の学生で、本人の前年所得が基準以下の人。",
    "benefit": "在学中の保険料の納付が猶予される。所得のめやすは、申請者本人の前年所得が「128万円+扶養親族等の数×38万円+社会保険料控除等」以下(家族の所得は問われない)。承認は4月から翌年3月までを単位とし、2年1か月前までさかのぼって申請できる。承認期間は10年以内であれば追納できる。",
-   "window": "市区町村の国民年金担当窓口、年金事務所、または代行事務を行う学校の窓口(郵送・電子申請も可)",
+   "window": "市区町村の国民年金担当窓口、年金事務所、または代行事務を行う学校の窓口(郵送も可。マイナポータルの電子申請は2026年12月23日時点で停止中)",
    "phone": "0570-003-004",
    "documents": [
     "学生証の写しまたは在学証明書(原本)",
@@ -5569,7 +5588,7 @@ window.SEIDO_DATA = {
    "steps": [
     "在学中の学校が対象校か、本人の所得が基準内か確認する",
     "学生証の写しか在学証明書を用意する",
-    "申請書を作成する(マイナポータルからの電子申請も選べる)",
+    "申請書を作成する(マイナポータルからの電子申請は2026年12月23日時点で停止中)",
     "市区町村の国民年金担当窓口・年金事務所・対応している学校の窓口のいずれかに提出する(郵送可)",
     "承認通知を確認する。年度ごとの制度のため、在学中は毎年度の申請を忘れないようにする"
    ],
@@ -5577,17 +5596,22 @@ window.SEIDO_DATA = {
     "承認期間は年金の受給資格期間に算入されるが、追納しない場合は老齢基礎年金の額には反映されないとされている",
     "追納は免除・納付猶予の承認を受けた期間の翌年度から起算して3年度目以降になると加算額が上乗せされる"
    ],
-   "recent": "",
+   "recent": "2026年12月19日から、マイナポータルの電子申請は不正アクセスへの対応で止まっている(12月23日時点。再開の時期は未定)。止まっている間は、窓口か郵送で手続きする。",
    "sources": [
     {
      "title": "国民年金保険料の学生納付特例制度(日本年金機構)",
      "url": "https://www.nenkin.go.jp/service/kokunen/menjo/20150514.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "国民年金保険料の追納制度(日本年金機構)",
      "url": "https://www.nenkin.go.jp/service/kokunen/menjo/20150331.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
+    },
+    {
+     "title": "マイナポータルのメンテナンスに伴う電子申請の停止のお知らせ(日本年金機構・2026年12月21日更新)",
+     "url": "https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202612/1221.html",
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -5601,7 +5625,7 @@ window.SEIDO_DATA = {
    ],
    "target": "出産予定または出産した国民年金第1号被保険者(出産日が平成31年2月1日以降の人)。",
    "benefit": "出産予定月(出産月)の前月から4か月間(多胎妊娠の場合は3か月前から6か月間)の保険料が免除される。免除された期間は保険料を納付したものとして老齢基礎年金の受給額に反映されるため、年金額が減らない。すでに納付していた分は充当または還付される。",
-   "window": "市区町村の国民年金担当窓口(郵送・電子申請も可)",
+   "window": "市区町村の国民年金担当窓口(郵送も可。マイナポータルの電子申請は2026年12月23日時点で停止中)",
    "phone": "0570-003-004",
    "documents": [
     "国民年金被保険者関係届書(申出書)",
@@ -5619,22 +5643,27 @@ window.SEIDO_DATA = {
     "出産後の届出も可能",
     "免除期間中も付加保険料は納付できる"
    ],
-   "recent": "令和8年(2026年)10月から、産前産後免除に続けて利用できる「育児免除」が始まった(届出が必要)。実母は産前産後免除に続く最大9か月(合計最大13か月)、実父・養父母は子の出産月から1歳誕生日の前月までの最大12か月が対象で、所得要件はなく、納付したものとして年金額に反映される。",
+   "recent": "令和8年(2026年)10月から、産前産後免除に続けて利用できる「育児免除」が始まった(届出が必要)。実母は産前産後免除に続く最大9か月(合計最大13か月)、実父・養父母は子の出産月から1歳誕生日の前月までの最大12か月が対象で、所得要件はなく、納付したものとして年金額に反映される。2026年12月19日から、マイナポータルの電子申請は不正アクセスへの対応で止まっている(12月23日時点。再開の時期は未定)。止まっている間は、窓口か郵送で手続きする。",
    "sources": [
     {
      "title": "国民年金保険料の産前産後期間の免除制度(日本年金機構)",
      "url": "https://www.nenkin.go.jp/service/kokunen/menjo/20180810.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "国民年金第1号被保険者の産前産後期間の保険料免除(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000193798_00001.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "令和8年10月から国民年金保険料の育児免除制度が始まります(日本年金機構)",
      "url": "https://www.nenkin.go.jp/tokusetsu/ikujimenjo.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
+    },
+    {
+     "title": "マイナポータルのメンテナンスに伴う電子申請の停止のお知らせ(日本年金機構・2026年12月21日更新)",
+     "url": "https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202612/1221.html",
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -5673,22 +5702,22 @@ window.SEIDO_DATA = {
     {
      "title": "保険料の軽減・減免(大阪市)",
      "url": "https://www.city.osaka.lg.jp/fukushi/page/0000369751.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "保険料はいくら(令和8年度)(仙台市)",
      "url": "https://www.city.sendai.jp/kenko-hoken/kurashi/tetsuzuki/kokumin/kenkohoken/hokenryo.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "令和8年度国民健康保険料について(明石市)",
      "url": "https://www.city.akashi.lg.jp/shimin_kenkou/kokuho_ka/new_info/r8hokennryou.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "厚生労働省 健康保険法等の一部を改正する法律(令和8年法律第31号)の概要",
      "url": "https://www.mhlw.go.jp/content/12400000/001713111.pdf",
-     "checked": "2026-12-08"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -5705,7 +5734,7 @@ window.SEIDO_DATA = {
     "genmen"
    ],
    "target": "後期高齢者医療制度の被保険者(75歳以上の人、および一定の障害があり広域連合の認定を受けた65歳以上の人)で、世帯主と被保険者全員の所得が基準以下の世帯。会社の健康保険などの被扶養者だった人。",
-   "benefit": "世帯の所得が基準以下の場合、均等割額が7割・5割・2割軽減される。令和8年度の基準(東京都後期高齢者医療広域連合)は▼7割軽減=43万円+(公的年金または給与所得者の合計数-1)×10万円以下▼5割軽減=これに31万円×被保険者数を加えた額以下▼2割軽減=これに57万円×被保険者数を加えた額以下。会社の健康保険などの被扶養者だった人は、加入から2年間は均等割が5割軽減され、所得割はかからない。保険料率は都道府県の広域連合ごとに異なる(東京都の令和8・9年度: 医療分の均等割額53,300円・所得割率9.88%)。東京都には所得割の独自軽減(所得金額15万円以下は50%、20万円以下は25%)もある。",
+   "benefit": "世帯の所得が基準以下の場合、均等割額が7割・5割・2割軽減される(令和8年度は、7割軽減が医療分に限り7.2割になる)。令和8年度の基準(東京都後期高齢者医療広域連合)は▼7割軽減=43万円+(公的年金または給与所得者の合計数-1)×10万円以下▼5割軽減=これに31万円×被保険者数を加えた額以下▼2割軽減=これに57万円×被保険者数を加えた額以下。会社の健康保険などの被扶養者だった人は、加入から2年間は均等割が5割軽減され、所得割はかからない。保険料率は都道府県の広域連合ごとに異なる(東京都の令和8・9年度: 医療分の均等割額53,300円・所得割率9.88%)。東京都には所得割の独自軽減(所得金額15万円以下は50%、20万円以下は25%)もある。",
    "window": "市区町村の後期高齢者医療担当窓口(制度の運営は都道府県ごとの後期高齢者医療広域連合)",
    "phone": "",
    "documents": [
@@ -5727,17 +5756,17 @@ window.SEIDO_DATA = {
     {
      "title": "令和8年度の後期高齢者医療保険料の計算方法(立川市)",
      "url": "https://www.city.tachikawa.lg.jp/kurashi/nenkin/1002477/1002485/1002502.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "高齢者医療制度(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/koukikourei/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "後期高齢者医療の保険料について(厚生労働省・PDF)",
      "url": "https://www.mhlw.go.jp/content/001255769.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -5772,12 +5801,12 @@ window.SEIDO_DATA = {
     {
      "title": "第9期(令和6年度〜令和8年度)の介護保険料設定の考え方(新宿区)",
      "url": "https://www.city.shinjuku.lg.jp/fukushi/file07_02_00002.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "65歳以上の方の介護保険料(令和6年度〜令和8年度)(多摩市)",
      "url": "https://www.city.tama.lg.jp/kenkofukushi/1008237/kaigo/seido/1014139.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -5812,17 +5841,17 @@ window.SEIDO_DATA = {
     {
      "title": "個人住民税|暮らしと税金(東京都主税局)",
      "url": "https://www.tax.metro.tokyo.lg.jp/kazei/life/kojin_ju",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "高額療養費制度を利用される皆さまへ(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "住民税の障害者控除・非課税(新宿区)",
      "url": "https://www.city.shinjuku.lg.jp/fukushi/file06_04_00058.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -5857,12 +5886,12 @@ window.SEIDO_DATA = {
     {
      "title": "NHK放送受信料の免除基準(羽幌町)",
      "url": "https://www.town.haboro.lg.jp/kurashi/fukushi/fukushi-sonota/nhk_jushinryou.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "NHK受信料の免除(横浜市)",
      "url": "https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fukushi/annai/zeikin/kokyo/receivingfree.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -5889,19 +5918,19 @@ window.SEIDO_DATA = {
    ],
    "notes": [
     "精神上の障害により事理を弁識する能力を欠く常況にある人も特別障害者にあたる",
-    "65歳以上で寝たきりなど常に複雑な介護を要する状態の人は、手帳がなくても対象として扱われる場合がある(市区町村の認定などの要件がある)"
+    "手帳がなくても、65歳以上で障害の程度が障害者に準ずるとして市区町村長などの認定を受けた人や、その年の12月31日の時点で身体の障害により6か月以上寝たきりで複雑な介護を必要とする人は、対象になる場合がある"
    ],
    "recent": "",
    "sources": [
     {
      "title": "No.1160 障害者控除(国税庁タックスアンサー)",
      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1160.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "住民税の障害者控除・非課税(新宿区)",
      "url": "https://www.city.shinjuku.lg.jp/fukushi/file06_04_00058.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -5938,7 +5967,7 @@ window.SEIDO_DATA = {
     {
      "title": "No.1120 医療費を支払ったとき(医療費控除)(国税庁タックスアンサー)",
      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -5974,12 +6003,12 @@ window.SEIDO_DATA = {
     {
      "title": "自動車税環境性能割・自動車税種別割の減免制度のご案内(東京都主税局)",
      "url": "https://www.tax.metro.tokyo.lg.jp/genmen/car-genmen",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "自動車税環境性能割及び軽自動車税環境性能割は廃止されました(東京都主税局)",
      "url": "https://www.tax.metro.tokyo.lg.jp/kazei/automobiles/kankyou/abolition",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -5993,7 +6022,7 @@ window.SEIDO_DATA = {
     "saigai"
    ],
    "target": "災害で住宅や家財に損害を受けた人、失業や廃業などで所得が大きく減った人、生活保護法による扶助を受けている人、多額の医療費の支出や盗難の被害で納付が難しくなった人など。対象と基準は市区町村の条例で定められている。",
-   "benefit": "申請により、個人住民税(令和6年度から併せて徴収される森林環境税を含む)の全部または一部が減免される場合がある。減免の理由と割合は市区町村により異なる。大阪市の例(2026年9月更新)では、生活保護法による扶助を受けている場合は全額免除。失業した場合は、同一生計配偶者・扶養親族がいない人で前年の合計所得金額180万円以下が全額免除、220万円以下が7割減額、260万円以下が5割減額(扶養親族の数が増えると基準額も上がる)。当年の合計所得金額の見積額が前年の10分の6以下に減る場合は、同じ所得区分ごとに「所得減少率を乗じた額」の7割・5割・3割が減額される。災害による被害は全額免除から1割5分減額まで。さいたま市の例(2026年4月更新)では、災害で死亡した場合は全部、災害で障害者になった場合は10分の9、住宅・家財の損害が価額の10分の3以上の場合と失業・廃業で所得が大幅に減った場合は8分の1・4分の1・2分の1・全部のいずれか、生活保護受給は全部の減免。",
+   "benefit": "申請により、個人住民税(令和6年度から併せて徴収される森林環境税を含む)の全部または一部が減免される場合がある。減免の理由と割合は市区町村により異なる。大阪市の例(2026年11月更新)では、生活保護法による扶助を受けている場合は全額免除。失業した場合は、同一生計配偶者・扶養親族がいない人で前年の合計所得金額180万円以下が全額免除、220万円以下が7割減額、260万円以下が5割減額(扶養親族の数が増えると基準額も上がる。預貯金などの金融資産にも上限があり、扶養親族などがいない人では250万円以下とされている)。当年の合計所得金額の見積額が前年の10分の6以下に減る場合は、同じ所得区分ごとに「所得減少率を乗じた額」の7割・5割・3割が減額される。災害による被害は全額免除から1割5分減額まで。さいたま市の例(2026年4月更新)では、災害で死亡した場合は全部、災害で障害者になった場合は10分の9、住宅・家財の損害が価額の10分の3以上の場合と失業・廃業で所得が大幅に減った場合は8分の1・4分の1・2分の1・全部のいずれか、生活保護受給は全部の減免。",
    "window": "市区町村の住民税(市民税)担当窓口または市税事務所",
    "phone": "",
    "documents": [
@@ -6021,12 +6050,12 @@ window.SEIDO_DATA = {
     {
      "title": "市民税・府民税・森林環境税の減額・免除制度について(大阪市)",
      "url": "https://www.city.osaka.lg.jp/zaisei/page/0000384659.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "個人市民税・県民税の減免(さいたま市)",
      "url": "https://www.city.saitama.lg.jp/001/153/004/002/001/001/p014681.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -6043,7 +6072,7 @@ window.SEIDO_DATA = {
     "saigai"
    ],
    "target": "災害によって受けた住宅や家財の損害金額がその価額の2分の1以上で、かつ、災害にあった年の所得金額の合計額が1,000万円以下の人。",
-   "benefit": "確定申告によりその年の所得税が軽減または免除される。令和8年4月1日現在の法令では、その年の所得金額の合計額が▼500万円以下=全額▼500万円超750万円以下=2分の1▼750万円超1,000万円以下=4分の1が軽減または免除される。給与や公的年金等の支払を受けている人は、その年分の合計所得金額の見積額が1,000万円以下であれば、見積額に応じて源泉所得税および復興特別所得税の全部または一部について徴収猶予や還付を受けられる場合があり、年内に手当てを受けられることがある。",
+   "benefit": "確定申告によりその年の所得税が軽減または免除される。令和8年4月1日現在の法令では、その年の所得金額の合計額が▼500万円以下=全額▼500万円超750万円以下=2分の1▼750万円超1,000万円以下=4分の1が軽減または免除される。給与や公的年金等の支払を受けている人は、その年分の合計所得金額の見積額が1,000万円以下であれば、見積額に応じて源泉所得税および復興特別所得税(令和9年分からは防衛特別所得税も含む)の全部または一部について徴収猶予や還付を受けられる場合があり、年内に手当てを受けられることがある。",
    "window": "納税地の所轄税務署(源泉所得税の徴収猶予は給与等の支払者を経由して申請できる)",
    "phone": "",
    "documents": [
@@ -6069,12 +6098,12 @@ window.SEIDO_DATA = {
     {
      "title": "No.1902 災害減免法による所得税の軽減免除(国税庁タックスアンサー)",
      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1902.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "No.8003 給与、公的年金等、報酬または料金の支払を受ける方が災害により被害を受けたときの源泉所得税および復興特別所得税の徴収猶予および還付(国税庁タックスアンサー)",
      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/saigai/8003.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -6091,7 +6120,7 @@ window.SEIDO_DATA = {
     "genmen",
     "saigai"
    ],
-   "target": "震災・風水害・火災など自然現象の異変や人為による異常な災害、害虫などの生物による異常な災害、盗難、横領によって資産に損害を受けた納税者。損害を受けた資産の所有者が、納税者本人、または納税者と生計を一にする配偶者やその他の親族でその年の総所得金額等が58万円以下(令和2年分から令和6年分までは48万円以下。令和8年12月1日施行の改正により、令和8年分からは62万円以下)の場合も対象。",
+   "target": "震災・風水害・火災など自然現象の異変や人為による異常な災害、害虫などの生物による異常な災害、盗難、横領によって資産に損害を受けた納税者。損害を受けた資産の所有者が、納税者本人、または納税者と生計を一にする配偶者やその他の親族でその年の総所得金額等が62万円以下(令和7年分は58万円以下、令和2年分から令和6年分までは48万円以下)の場合も対象。",
    "benefit": "次の2つのうち多い方の金額を所得から差し引ける。▼(損害金額+災害等関連支出の金額-保険金などで補填される金額)-総所得金額等×10%▼(災害関連支出の金額-保険金などで補填される金額)-5万円。その年の所得から引ききれない金額は、翌年以後3年間(東日本大震災または令和5年4月1日以後に発生する特定非常災害は5年間)繰り越して控除できる。(令和8年4月1日現在の法令による)",
    "window": "納税地の所轄税務署(確定申告。e-Taxでも申告できる)",
    "phone": "",
@@ -6113,17 +6142,17 @@ window.SEIDO_DATA = {
     "災害減免法による所得税の軽減免除とは、どちらか一方だけを選ぶ",
     "所得税の申告をすれば、住民税の計算にも反映される"
    ],
-   "recent": "令和5年4月1日以後に発生する特定非常災害による損失については、繰越控除ができる期間が翌年以後3年間から5年間に延長されている。また、生計を一にする親族の資産が対象になるかを判定する総所得金額等の要件は、令和2年分から令和6年分までの48万円以下から58万円以下に引き上げられ、さらに令和8年12月1日施行の改正で、令和8年分からは62万円以下になる。",
+   "recent": "令和5年4月1日以後に発生する特定非常災害による損失については、繰越控除ができる期間が翌年以後3年間から5年間に延長されている。また、生計を一にする親族の資産が対象になるかを判定する総所得金額等の要件は、令和2年分から令和6年分までの48万円以下から58万円以下に引き上げられ、さらに令和8年12月1日施行の改正で、令和8年分からは62万円以下になった。",
    "sources": [
     {
      "title": "No.1110 災害や盗難などで資産に損害を受けたとき(雑損控除)(国税庁タックスアンサー)",
      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1110.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "No.1902 災害減免法による所得税の軽減免除(国税庁タックスアンサー)",
      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1902.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -6142,7 +6171,7 @@ window.SEIDO_DATA = {
     "saigai"
    ],
    "target": "災害・盗難、病気やけが、事業の休廃業や著しい損失などで税金を一度に納めることが難しい人。税を一時に納付すると生活の維持や事業の継続が困難になるおそれがある人。",
-   "benefit": "申請により、原則として1年以内の期間、納付が猶予され、その期間内での分割納付が認められる場合がある(国税では、やむを得ない理由があるときに当初の猶予期間と合わせて2年を超えない範囲で延長が認められることがある。都税の徴収猶予・換価の猶予はいずれも最長1年間)。猶予が認められた期間に対応する延滞税・延滞金は全部または一部が免除される(都税の例では、災害や病気などによる徴収猶予は延滞金が全額免除、事業の休廃止や著しい損失による場合は猶予特例基準割合を超える部分が免除)。換価の猶予では財産の差押えや換価(公売)が猶予される場合もある。国税の換価の猶予は、納期限から6か月以内の申請、猶予を受けようとする国税以外の国税の滞納がないことなどが要件(令和8年4月1日現在の法令)。都税の換価の猶予は納期限から3か月以内の申請とされている。",
+   "benefit": "申請により、原則として1年以内の期間、納付が猶予され、その期間内での分割納付が認められる場合がある(国税では、やむを得ない理由があるときに当初の猶予期間と合わせて2年を超えない範囲で延長が認められることがある。都税の徴収猶予・換価の猶予はいずれも最長1年間で、やむを得ない理由があるときは、申請により当初の期間と合わせて2年以内で延長が認められることがある)。猶予が認められた期間に対応する延滞税・延滞金は全部または一部が免除される(都税の例では、災害や病気などによる徴収猶予は延滞金が全額免除、事業の休廃止や著しい損失による場合は猶予特例基準割合を超える部分が免除)。換価の猶予では財産の差押えや換価(公売)が猶予される場合もある。国税の換価の猶予は、納期限から6か月以内の申請、猶予を受けようとする国税以外の国税の滞納がないことなどが要件(令和8年4月1日現在の法令)。都税の換価の猶予は納期限から3か月以内の申請とされている。",
    "window": "国税は納税地の所轄税務署(徴収担当)、地方税は都道府県税事務所または市区町村の納税・徴収担当窓口",
    "phone": "",
    "documents": [
@@ -6165,22 +6194,22 @@ window.SEIDO_DATA = {
     "申請せずに滞納が続くと財産の差押えが行われることがあるため、納付が難しいと分かった時点で早めに窓口に相談する",
     "要件・申請期限・様式は国税と地方税で異なり、地方税は自治体によっても異なる"
    ],
-   "recent": "延滞税の割合は毎年見直されており、令和8年(2026年)は納期限の翌日から2か月を経過する日までが年2.8%、それ以後が年9.1%とされている(令和8年4月1日現在の法令)。",
+   "recent": "延滞税の割合は毎年見直されており、令和8年(2026年)は納期限の翌日から2か月を経過する日までが年2.8%、それ以後が年9.1%とされている。令和9年(2027年)1月1日から12月31日までは、それぞれ年3.2%と年9.5%になる(令和8年11月30日現在の法令)。",
    "sources": [
     {
      "title": "No.9206 国税を期限内に納付できないとき(国税庁タックスアンサー)",
      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/osirase/9206.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "No.9205 延滞税について(国税庁タックスアンサー)",
      "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/osirase/9205.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "納税が困難な方に対する猶予制度について(東京都主税局)",
      "url": "https://www.tax.metro.tokyo.lg.jp/tozei_nouzei/new_virus_yuyo",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -6198,7 +6227,7 @@ window.SEIDO_DATA = {
     "saigai"
    ],
    "target": "土地や家屋を所有していて、災害(火災・風水害・地震など)で被害を受けた人、生活保護法による扶助を受けている人、収入が少なく納付が難しい高齢者・障害者・寡婦・ひとり親などで、市区町村の条例が定める要件にあてはまる人。",
-   "benefit": "地方税法第367条にもとづき、市区町村の条例が定めるところにより固定資産税(あわせて都市計画税)が減免される場合がある。対象と割合は市区町村により異なる。大阪市の例(2025年4月更新)では、生活扶助を受けている人が所有する固定資産は免除、一定の要件を満たす65歳以上・特別障害者・寡婦またはひとり親の人は5割減免、災害による被害は土地・家屋とも被害の程度に応じて免除から2割の減免。堺市の例(2025年12月更新)では、生活保護法による生活扶助を受けている人が所有する固定資産は10割免除、生活困窮者(賦課期日に65歳以上・特別障害者・寡婦またはひとり親のいずれかで、所得が住民税均等割の非課税限度額以下、居住する家屋と敷地のみを所有、年税額50,000円以下、居住部分が床面積の2分の1以上で課税床面積70平方メートル以下などの要件をすべて満たす場合)は5割減免。",
+   "benefit": "地方税法第367条にもとづき、市区町村の条例が定めるところにより固定資産税(あわせて都市計画税)が減免される場合がある。対象と割合は市区町村により異なる。大阪市の例(2026年11月更新)では、生活扶助を受けている人が所有し自分で使う家屋とその敷地(それぞれ70平方メートルまで)は免除、一定の要件を満たす65歳以上・特別障害者・寡婦またはひとり親の人は5割減免、災害による被害は土地・家屋とも被害の程度に応じて免除から2割の減免。堺市の例(2025年12月更新)では、生活保護法による生活扶助を受けている人が所有する固定資産は10割免除、生活困窮者(賦課期日に65歳以上・特別障害者・寡婦またはひとり親のいずれかで、所得が住民税均等割の非課税限度額以下、居住する家屋と敷地のみを所有、年税額50,000円以下、居住部分が床面積の2分の1以上で課税床面積70平方メートル以下などの要件をすべて満たす場合)は5割減免。",
    "window": "市区町村の固定資産税(資産税)担当窓口または市税事務所",
    "phone": "",
    "documents": [
@@ -6226,17 +6255,17 @@ window.SEIDO_DATA = {
     {
      "title": "固定資産税および都市計画税の減免(大阪市)",
      "url": "https://www.city.osaka.lg.jp/zaisei/page/0000233867.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "税負担が困難な方へ 固定資産税を減免(堺市)",
      "url": "https://www.city.sakai.lg.jp/kurashi/zei/shizei/koteishi/koteigenmen.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "固定資産税の概要(総務省)",
      "url": "https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/149767_08.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -6278,12 +6307,12 @@ window.SEIDO_DATA = {
     {
      "title": "厚生年金保険料等の免除(産前産後休業・育児休業等期間)(日本年金機構)",
      "url": "https://www.nenkin.go.jp/service/kounen/hokenryo/menjo/20140122-01.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "6-4: 育児休業等を取得し、保険料の免除を受けようとするとき(日本年金機構)",
      "url": "https://www.nenkin.go.jp/shinsei/kounen/tekiyo/menjo/20140403-01.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -6324,22 +6353,22 @@ window.SEIDO_DATA = {
     {
      "title": "高等教育の修学支援新制度(文部科学省 特設サイト)",
      "url": "https://www.mext.go.jp/kyufu/",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "制度の概要(文部科学省)",
      "url": "https://www.mext.go.jp/kyufu/outline/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "給付奨学金の支給額(JASSO)",
      "url": "https://www.jasso.go.jp/shogakukin/about/kyufu/kingaku.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "令和7年度からの多子世帯に対する大学等の授業料等減免について(文部科学省)",
      "url": "https://www.mext.go.jp/content/20250416-mxt_gakushi01_100001505_4.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -6381,12 +6410,12 @@ window.SEIDO_DATA = {
     {
      "title": "高校生等への修学支援(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/mushouka/index.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "高等学校等就学支援金制度に関するQ&A(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/mushouka/1342600.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -6429,22 +6458,22 @@ window.SEIDO_DATA = {
     {
      "title": "高校生等への修学支援(高校生等奨学給付金)(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/mushouka/index.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "高校生等奨学給付金リーフレット(令和8年度)(文部科学省)",
      "url": "https://www.mext.go.jp/content/20260616-mxt_shuukyo03-100002595_18.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "令和8年度 奨学のための給付金(高校生等奨学給付金)(沖縄県)",
      "url": "https://www.pref.okinawa.jp/kyoiku/edu/1008819/1008843/1008848.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "千葉県私立高等学校等奨学のための給付金(高校生等奨学給付金)(千葉県)",
      "url": "https://www.pref.chiba.lg.jp/gakuji/shiritsutou/gakuhi-josei/josei-kyuufukin.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -6486,42 +6515,42 @@ window.SEIDO_DATA = {
     {
      "title": "奨学金(JASSO)",
      "url": "https://www.jasso.go.jp/shogakukin/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "給付奨学金の支給額(JASSO)",
      "url": "https://www.jasso.go.jp/shogakukin/about/kyufu/kingaku.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "第一種奨学金の貸与月額(JASSO)",
      "url": "https://www.jasso.go.jp/shogakukin/about/taiyo/taiyo_1shu/kingaku/2018ikou.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "第二種奨学金の貸与月額(JASSO)",
      "url": "https://www.jasso.go.jp/shogakukin/about/taiyo/taiyo_2shu/kingaku.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "入学時特別増額貸与奨学金(JASSO)",
      "url": "https://www.jasso.go.jp/shogakukin/about/taiyo/nyuzo/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "貸与奨学金(JASSO)",
      "url": "https://www.jasso.go.jp/shogakukin/about/taiyo/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "お問い合わせ先一覧(JASSO)",
      "url": "https://www.jasso.go.jp/about/toiawase/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "予約採用(JASSO)",
      "url": "https://www.jasso.go.jp/shogakukin/moshikomi/yoyaku/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -6558,12 +6587,12 @@ window.SEIDO_DATA = {
     {
      "title": "教育訓練給付金(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/kyouiku.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "教育訓練休暇給付金(厚生労働省・労働局案内)",
      "url": "https://jsite.mhlw.go.jp/tokyo-hellowork/list/tachikawa/kyushokusha/kyouikukunrenkyuukakyuufukin.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed"
@@ -6598,12 +6627,12 @@ window.SEIDO_DATA = {
     {
      "title": "夜間中学の設置促進・充実について(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/yakan/index.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "夜間中学で学びたい方へ(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/yakan/index_00005.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -6619,7 +6648,7 @@ window.SEIDO_DATA = {
     "manabi"
    ],
    "target": "受験する年度の終わりまでに満16歳以上になる人。高等学校に在籍したまま受験することもできる。ただし、すでに大学入学資格を持っている人は受験できないとされている。高校を卒業していない人の進学・資格取得の道を開く試験。",
-   "benefit": "合格すると大学・短期大学・専門学校の受験資格が得られる。就職や国家資格の受験でも、高等学校卒業と同等とみなされる場合がある。試験は年2回実施(令和8年度は第1回が8月6日〜7日、第2回が11月7日〜8日)。",
+   "benefit": "合格すると大学・短期大学・専門学校の受験資格が得られる。就職や国家資格の受験でも、高等学校卒業と同等とみなされる場合がある。試験は年2回実施(令和8年度は第1回が8月6日〜7日、第2回が11月7日〜8日で、どちらも終わっている。令和9年度の日程は、2026年12月23日時点で文部科学省のサイトにまだ載っていない)。",
    "window": "文部科学省(総合教育政策局生涯学習推進課)。出願方法は受験案内に従う",
    "phone": "03-5253-4111",
    "documents": [
@@ -6642,7 +6671,7 @@ window.SEIDO_DATA = {
     {
      "title": "高等学校卒業程度認定試験(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/koutou/shiken/index.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -6683,12 +6712,12 @@ window.SEIDO_DATA = {
     {
      "title": "特別支援教育就学奨励費負担等 内容の説明(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/tokubetu/main/006/1310461.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "特別支援教育 令和7年度実施事業(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/tokubetu/main/006/r07/1422837_00004.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -6705,7 +6734,7 @@ window.SEIDO_DATA = {
     "manabi"
    ],
    "target": "ひとり親家庭の親またはその児童。高卒認定分は、高等学校卒業程度認定試験に合格することが適職に就くために必要と認められること、母子・父子自立支援プログラムの策定等を受けていることが要件で、高等学校卒業者など大学入学資格を既に持つ人は対象外とされている。大学授業料等の助成分は、ひとり親家庭の親で、学士号等を取得することが適職に就くために必要と認められることなどが要件。",
-   "benefit": "返還不要の給付。高等学校卒業程度認定試験の対策講座では、通信制の場合、受講開始時に最大40%(上限10万円)、受講修了時に最大50%(受講開始時と合わせて上限12万5千円)、合格時に10%(合計で上限15万円)が支給される。通学または通学と通信の併用の場合は、受講開始時に最大40%(上限20万円)、受講修了時に最大50%(受講開始時と合わせて上限25万円)、合格時に10%(合計で上限30万円)。大学または短期大学(通信制を含む)については、入学金および授業料の6割相当額(修学年数×上限40万円)が助成される。",
+   "benefit": "返還不要の給付。高等学校卒業程度認定試験の対策講座では、通信制の場合、受講開始時に最大40%(上限10万円)、受講修了時に最大50%(受講開始時と合わせて上限12万5千円)、合格時に10%(合計で上限15万円)が支給される。合格時の分は、受講修了日から2年以内に全科目に合格した場合に支給される。通学または通学と通信の併用の場合は、受講開始時に最大40%(上限20万円)、受講修了時に最大50%(受講開始時と合わせて上限25万円)、合格時に10%(合計で上限30万円)。大学または短期大学(通信制を含む)については、入学金および授業料の6割相当額(修学年数×上限40万円)が助成される。",
    "window": "住んでいる市の児童福祉(ひとり親家庭福祉)主管課。町村に住んでいる場合は都道府県の担当課",
    "phone": "",
    "documents": [
@@ -6730,36 +6759,37 @@ window.SEIDO_DATA = {
     {
      "title": "ひとり親家庭学び直し支援事業(旧 ひとり親家庭高等学校卒業程度認定試験合格支援事業)(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/hitori-oya/goukakushien",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "ひとり親家庭等関係(こども家庭庁)",
      "url": "https://www.cfa.go.jp/policies/hitori-oya",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
   },
   {
    "id": "shingaku-junbi-kyufukin",
-   "name": "進学準備給付金(生活保護法)",
-   "short": "生活保護世帯の子の進学時に出る一時金",
+   "name": "進学・就職準備給付金(生活保護法)",
+   "short": "生活保護世帯の子が進学・就職するときに出る一時金",
    "cats": [
     "manabi",
     "seikatsu"
    ],
-   "target": "生活保護を受けている世帯の子どもで、大学・短期大学・専修学校専門課程などの特定教育訓練施設へ進学する人。18歳に達する日以後の最初の3月31日までの間にある人のほか、その日を過ぎた高等学校等就学者で卒業後直ちに進学する人なども対象になる場合がある。高等専門学校専攻科、特別支援学校高等部専攻科、防衛大学校など国家公務員として採用される教育訓練施設は対象外とされている。",
-   "benefit": "進学時に一度だけ支給される返還不要の一時金。進学にあたって転居する人は30万円、その他(自宅から通学する人)は10万円。出身世帯の住居から転居して親族の住居等から通学する場合も30万円とされている。",
+   "target": "生活保護を受けている世帯の子どもで、大学・短期大学・専修学校専門課程などの特定教育訓練施設へ進学する人、または安定した職業に就く人。就職の場合は、おおむね6か月以上雇われる見込みがあり、最低限度の生活に必要な収入を得られると認められる仕事が対象で、自営業を始める人なども含まれる場合がある。18歳に達する日以後の最初の3月31日までの間にある人のほか、その日を過ぎた高等学校等就学者で、卒業後直ちに進学する人や引き続いて就職する人なども対象になる場合がある。高等専門学校専攻科、特別支援学校高等部専攻科、防衛大学校など国家公務員として採用される教育訓練施設は対象外とされている。",
+   "benefit": "進学または就職のときに一度だけ支給される返還不要の一時金。進学・就職に伴って転居する人は30万円、その他(自宅から通学・通勤する人など)は10万円。出身世帯の住居から転居して親族の住居等から通学する場合も30万円とされている。",
    "window": "生活保護を担当する福祉事務所(保護の実施機関)",
    "phone": "",
    "documents": [
-    "進学準備給付金支給申請書",
-    "入学金を納付したことを証明する書類の写し、または入学手続が完了したことを確認できる書類",
-    "転居する場合は賃貸借契約書の写しなど"
+    "進学・就職準備給付金支給申請書",
+    "進学の場合: 入学金を納付したことを証明する書類の写し、または入学手続が完了したことを確認できる書類",
+    "転居する場合は賃貸借契約書の写しなど",
+    "就職の場合: 就職先と、必要な収入を得られる見込みが確認できる書類(具体的な書類は福祉事務所の案内による)"
    ],
    "steps": [
-    "進学が決まったら担当のケースワーカーまたは福祉事務所に相談する",
-    "入学金の納付や入学手続の完了を証明する書類をそろえる",
+    "進学または就職が決まったら担当のケースワーカーまたは福祉事務所に相談する",
+    "入学金の納付や入学手続の完了を証明する書類、または就職先が確認できる書類をそろえる",
     "申請書とあわせて福祉事務所へ提出する",
     "審査を経て支給される(標準処理期間は申請のあった日から14日以内とされている)"
    ],
@@ -6768,17 +6798,32 @@ window.SEIDO_DATA = {
     "進学にあたって世帯分離となる場合があり、世帯分離の要件を満たしているかは少なくとも年1回検討されるとされている",
     "授業料や生活費については高等教育の修学支援新制度など別の制度もあるため、福祉事務所や進学先への確認が役立つ"
    ],
-   "recent": "",
+   "recent": "2024年4月24日公布の法改正で、安定した職業に就く人も対象に加わり、名称が「進学準備給付金」から「進学・就職準備給付金」に変わった(2024年1月1日にさかのぼって適用)。",
    "sources": [
     {
      "title": "生活保護法による進学準備給付金の支給について(平成30年6月8日社援発第608006号)(厚生労働省)",
      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc3452&dataType=1&pageNo=1",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "生活保護法による進学準備給付金の取扱いについて(平成30年6月8日社援保発第608002号)(厚生労働省)",
      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc3453&dataType=1&pageNo=1",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
+    },
+    {
+     "title": "生活困窮者自立支援法等の一部を改正する法律の公布等について(令和6年4月24日社援発0424第1号)(厚生労働省)",
+     "url": "https://www.mhlw.go.jp/content/001563155.pdf",
+     "checked": "2026-12-23"
+    },
+    {
+     "title": "生活保護法施行規則(第18条の7から第18条の11まで)(厚生労働省)",
+     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82050000&dataType=0&pageNo=1",
+     "checked": "2026-12-23"
+    },
+    {
+     "title": "生活保護法施行規則第18条の10の規定に基づき厚生労働大臣が定める額(厚生労働省告示第244号・令和6年改正)(厚生労働省)",
+     "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab6458&dataType=0&pageNo=1",
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -6814,17 +6859,17 @@ window.SEIDO_DATA = {
     {
      "title": "生活困窮者自立支援制度(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059425.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "生活困窮者自立支援制度の沿革(厚生労働省)",
      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000073432.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "子どもの学習・生活支援事業に関するガイドライン(厚生労働省)",
      "url": "https://www.mhlw.go.jp/content/001506554.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok"
@@ -6838,7 +6883,7 @@ window.SEIDO_DATA = {
    ],
    "target": "融資の対象となる学校に入学または在学する人の保護者。世帯の年収(所得)に、子どもの人数に応じた上限が設けられている。上限額は子ども1人790万円(事業所得者は600万円)、2人890万円(690万円)、3人990万円(790万円)、4人1,090万円(890万円)、5人1,190万円(990万円)。子ども2人以内の場合は、勤続(営業)年数が3年未満、居住年数が1年未満、自宅外通学(予定)、単身赴任、海外留学資金、借入金返済の負担率が年収の30%超、要介護(要支援)認定を受けた親族の介護費用の負担、大規模な災害による被災のいずれかに当てはまると世帯年収990万円まで要件が緩和される。",
    "benefit": "入学金・授業料・受験費用・教科書代・アパートやマンションの敷金や家賃などに使える融資(借入であり返済が必要)。融資限度額は子ども1人につき350万円で、自宅外通学、修業年限5年以上の大学(昼間部)、大学院、海外留学のいずれかの資金として利用する場合は450万円。金利は令和8年(2026年)11月2日現在で年4.60%の固定金利。交通遺児家庭、母子家庭、父子家庭、世帯年収200万円(所得132万円)以内の人、子どもが3人以上で世帯年収500万円(所得356万円)以内の人は、金利が0.4%引き下げられる。",
-   "window": "日本政策金融公庫(インターネットからの申込みができる)",
+   "window": "日本政策金融公庫(インターネットからの申込みができる。令和8年9月28日からは「日本公庫ダイレクト」への会員登録(無料)とログインが必要)",
    "phone": "0570-008656",
    "documents": [
     "借入申込書",
@@ -6865,22 +6910,22 @@ window.SEIDO_DATA = {
     {
      "title": "教育一般貸付(国の教育ローン)(日本政策金融公庫)",
      "url": "https://www.jfc.go.jp/n/finance/search/ippan.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "国の教育ローン ご利用条件・返済シミュレーション(日本政策金融公庫)",
      "url": "https://www.jfc.go.jp/n/finance/ippan/sim.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "教育資金に関するご融資(国の教育ローン)の金利(日本政策金融公庫)",
      "url": "https://www.jfc.go.jp/n/rate/natioinal.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "よくあるご質問 国の教育ローンのご利用をお考えの方(日本政策金融公庫)",
      "url": "https://www.jfc.go.jp/n/faq/kyoqa_m.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -6922,77 +6967,77 @@ window.SEIDO_DATA = {
     {
      "title": "不登校に関する地元の相談窓口(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/06112214.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "不登校に関する地元の相談窓口 関東地方のページ(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/kanto.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "不登校対策(COCOLOプラン等)について(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1397802_00005.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "誰一人取り残されない学びの保障に向けた不登校対策 COCOLOプラン(文部科学省・令和5年3月)",
      "url": "https://www.mext.go.jp/content/20230418-mxt_jidou02-000028870-cc.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "【保護者等向け】不登校児童生徒の出席扱い・成績評価について(文部科学省)",
      "url": "https://www.mext.go.jp/content/20260407-mxt_jidou01-000028870-002.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "「24時間子供SOSダイヤル」について(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1306988.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "子供のSOSの相談窓口(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/06112210.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "義務教育の段階における普通教育に相当する教育の機会の確保等に関する法律(文部科学省掲載の条文)",
      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1380960.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "義務教育の段階における普通教育に相当する教育の機会の確保等に関する基本指針の策定について(通知)(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1384370.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "不登校児童生徒への支援の在り方について(通知)令和元年10月25日(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1422155.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "不登校児童生徒が欠席中に行った学習の成果に係る成績評価について(通知)令和6年8月29日(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1422155_00002.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "学びの多様化学校(いわゆる不登校特例校)について(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1387008.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "「不登校特例校」の新たな名称について(通知)令和5年8月31日(文部科学省)",
      "url": "https://www.mext.go.jp/content/20230905-mxt_jidou02-100002759_a.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "学びの多様化学校(いわゆる不登校特例校)の設置者一覧(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/1387004.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "不登校への対応について(文部科学省)",
      "url": "https://www.mext.go.jp/a_menu/shotou/seitoshidou/04121505/004.htm",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -7063,27 +7108,27 @@ window.SEIDO_DATA = {
     {
      "title": "内閣府 被災者支援に関する各種制度の概要(令和8年6月1日現在)",
      "url": "https://www.bousai.go.jp/taisaku/hisaisyagyousei/pdf/kakusyuseido_tsuujou.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "内閣府 災害に係る住家の被害認定",
      "url": "https://www.bousai.go.jp/taisaku/unyou.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "横浜市 被災した場合の証明書の交付(罹災証明書・火災を除く)",
      "url": "https://www.city.yokohama.lg.jp/bousai-kyukyu-bohan/bousai-saigai/iza/hisaisha/risai.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "神戸市 罹災証明書・罹災届出証明の発行(火災を除く)",
      "url": "https://www.city.kobe.lg.jp/a84453/bosai/emergency/hisaishashien/risai/index.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "内閣府 被害認定に関するQ&A",
      "url": "https://www.bousai.go.jp/taisaku/pdf/higai_qa.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
@@ -7135,22 +7180,22 @@ window.SEIDO_DATA = {
     {
      "title": "内閣府 被災者生活再建支援制度の概要",
      "url": "https://www.bousai.go.jp/taisaku/seikatsusaiken/pdf/140612gaiyou.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "内閣府 被災者生活再建支援法",
      "url": "https://www.bousai.go.jp/taisaku/seikatsusaiken/shiensya.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "内閣府 被災者支援に関する各種制度の概要(令和8年6月1日現在)",
      "url": "https://www.bousai.go.jp/taisaku/hisaisyagyousei/pdf/kakusyuseido_tsuujou.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "石川県 令和6年(2024年)能登半島地震における被災者生活再建支援金について",
      "url": "https://www.pref.ishikawa.lg.jp/saigai/hisaisyasaikenshienkin.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -7201,12 +7246,12 @@ window.SEIDO_DATA = {
     {
      "title": "内閣府 被災者支援に関する各種制度の概要(令和8年6月1日現在)",
      "url": "https://www.bousai.go.jp/taisaku/hisaisyagyousei/pdf/kakusyuseido_tsuujou.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "内閣府 災害弔慰金の支給等に関する法律",
      "url": "https://www.bousai.go.jp/taisaku/choui/choui.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -7256,12 +7301,12 @@ window.SEIDO_DATA = {
     {
      "title": "内閣府 被災者支援に関する各種制度の概要(令和8年6月1日現在)",
      "url": "https://www.bousai.go.jp/taisaku/hisaisyagyousei/pdf/kakusyuseido_tsuujou.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "内閣府 災害弔慰金の支給等に関する法律",
      "url": "https://www.bousai.go.jp/taisaku/choui/choui.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -7309,22 +7354,22 @@ window.SEIDO_DATA = {
     {
      "title": "防災庁 災害救助法の概要(令和8年11月)",
      "url": "https://www.bousai.go.jp/oyakudachi/pdf/kyuujo_a7.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "内閣府 被災者支援に関する各種制度の概要(令和8年6月1日現在)",
      "url": "https://www.bousai.go.jp/taisaku/hisaisyagyousei/pdf/kakusyuseido_tsuujou.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "内閣府 災害対策基本法等の一部を改正する法律(令和7年法律第51号)",
      "url": "https://www.bousai.go.jp/taisaku/kihonhou/kihonhou_r7_01.html",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "内閣府 災害対策基本法等の一部を改正する法律の概要",
      "url": "https://www.bousai.go.jp/taisaku/kihonhou/pdf/r7_01_gaiyou.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "ok",
@@ -7379,12 +7424,12 @@ window.SEIDO_DATA = {
     {
      "title": "内閣府 被災者支援に関する各種制度の概要(令和8年6月1日現在)",
      "url": "https://www.bousai.go.jp/taisaku/hisaisyagyousei/pdf/kakusyuseido_tsuujou.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     },
     {
      "title": "防災庁 災害救助法の概要(令和8年11月)",
      "url": "https://www.bousai.go.jp/oyakudachi/pdf/kyuujo_a7.pdf",
-     "checked": "2026-11-26"
+     "checked": "2026-12-23"
     }
    ],
    "verified": "fixed",
