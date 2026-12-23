@@ -6,7 +6,7 @@
    🔴 更新のたびに CACHE 名を必ず上げる(feedback-always-bump-version)
    🔴 css/js の ?v= は index.html・js/app.js(ASSET_V)と必ず同じ値にする。
       これを揃えないと、旧SWが残る端末で「新しいHTML+古いJS」の組み合わせになり初回起動が壊れる */
-const CACHE = 'seido-v26';
+const CACHE = 'seido-v27';
 const ASSETS = [
   './',
   './index.html',
@@ -30,7 +30,8 @@ self.addEventListener('install', (e) => {
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))
+      // 消すのは自分の古い箱だけ。同じ置き場(GitHub Pages)のほかのアプリや SOYOAI の AI本体の箱を消さない(2026-12-23)
+      Promise.all(keys.filter((k) => k.indexOf('seido-v') === 0 && k !== CACHE).map((k) => caches.delete(k)))
     ).then(() => self.clients.claim())
   );
 });
