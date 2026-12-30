@@ -2495,16 +2495,16 @@ window.SEIDO_L10N.en = {
   "recent": "From FY2022, expansion of centers to municipalities and the hikikomori support station program began, and in FY2025 (Reiwa 7) centers are run by 47 municipalities and stations by 129 local governments"
  },
  "jisatsu-taisaku-soudan": {
-  "name": "Suicide prevention consultation lines (#Inochi SOS, Yorisoi Hotline, and others)",
+  "name": "Suicide prevention consultation lines (Yorisoi Hotline, #Inochi SOS, and others)",
   "short": "Phone and social media consultation for feelings painful enough to make a person want to die",
   "target": "People who feel so distressed that they want to die, people for whom living is painful, and people worried about someone close to them (consultation is not limited to the person themselves)",
-  "benefit": "#Inochi SOS (0120-061-338) is answered by trained counselors 24 hours a day, every day, toll-free. The Yorisoi Hotline (0120-279-338) operates 24 hours, free of charge, and also handles themed consultation on daily life, domestic violence, sexual violence, and foreign languages. Inochi no Denwa (0120-783-556) operates daily from 16:00 to 21:00 (on the 10th of each month, from 8:00 through to 8:00 the next morning), free of charge. The Mental Health Consultation Unified Dial (0570-064-556) connects to a publicly funded consultation service of the prefecture or government-designated city (days and hours differ by area). Consultation by social media and chat, run by services such as Ikizurabit, Anata no Ibasho, and the BOND Project, is also listed on the Ministry of Health, Labour and Welfare's Mamorouyo Kokoro portal",
+  "benefit": "The Yorisoi Hotline (0120-279-338) operates 24 hours a day, every day, free of charge, and also handles themed consultation on daily life, domestic violence, sexual violence, and foreign languages. #Inochi SOS (0120-061-338) is answered by trained counselors every day from 9:00 to 23:00 (calls accepted until 22:30), toll-free. Inochi no Denwa (0120-783-556) operates daily from 16:00 to 21:00 (on the 10th of each month, from 8:00 through to 8:00 the next morning), free of charge. The Mental Health Consultation Unified Dial (0570-064-556) connects to a publicly funded consultation service of the prefecture or government-designated city (days and hours differ by area). Consultation by social media and chat, run by services such as Anata no Ibasho and the BOND Project, is also listed on the Ministry of Health, Labour and Welfare's Mamorouyo Kokoro portal",
   "window": "Each consultation service (listed on the Ministry of Health, Labour and Welfare's Mamorouyo Kokoro portal, まもろうよ こころ)",
   "documents": [
    "No documents are needed (consultation can be anonymous)"
   ],
   "steps": [
-   "For a phone call, dial #Inochi SOS (0120-061-338) or the Yorisoi Hotline (0120-279-338)",
+   "For a phone call, dial the Yorisoi Hotline (0120-279-338, 24 hours) or #Inochi SOS (0120-061-338, 9:00 to 23:00)",
    "For those who find phone calls difficult, choose a social media or chat service from the Mamorouyo Kokoro portal",
    "Talk about the painful feelings just as they are (there is no need for them to be organized)",
    "Ask, as needed, for a referral to local health, medical, or living-support services"
@@ -2515,7 +2515,7 @@ window.SEIDO_L10N.en = {
    "The Yorisoi Hotline has a number dedicated to Fukushima Prefecture (0120-279-226). From IP phones and similar services, use 050-3655-0279 (24 hours)"
   ],
   "recent": "",
-  "phoneNote": "#Inochi SOS: every day, 24 hours, free call"
+  "phoneNote": "Yorisoi Hotline: every day, 24 hours, free call"
  },
  "houterasu-houritsu-shien": {
   "name": "Houterasu, the Japan Legal Support Center (civil legal aid and legal consultation for victims of domestic violence and similar harm)",

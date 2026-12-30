@@ -6,17 +6,17 @@
    🔴 更新のたびに CACHE 名を必ず上げる(feedback-always-bump-version)
    🔴 css/js の ?v= は index.html・js/app.js(ASSET_V)と必ず同じ値にする。
       これを揃えないと、旧SWが残る端末で「新しいHTML+古いJS」の組み合わせになり初回起動が壊れる */
-const CACHE = 'seido-v27';
+const CACHE = 'seido-v28';
 const ASSETS = [
   './',
   './index.html',
   './privacy.html',
-  './css/style.css?v=1.24',
-  './js/audio.js?v=1.24',
-  './js/i18n.js?v=1.24',
-  './js/data.js?v=1.24',
-  './js/data_en.js?v=1.24',
-  './js/app.js?v=1.24',
+  './css/style.css?v=1.25',
+  './js/audio.js?v=1.25',
+  './js/i18n.js?v=1.25',
+  './js/data.js?v=1.25',
+  './js/data_en.js?v=1.25',
+  './js/app.js?v=1.25',
   './manifest.webmanifest',
   './icons/icon.svg',
   './icons/icon-192.png',
